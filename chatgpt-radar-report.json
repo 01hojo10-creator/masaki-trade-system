@@ -1,8 +1,8 @@
 {
   "ready": true,
   "marketDate": "2026-12-03",
-  "generatedAt": "2026-12-03T09:35:00+09:00",
-  "runId": "20261203-093135-eng001",
+  "generatedAt": "2026-12-03T12:30:00+09:00",
+  "runId": "20261203-112805-eng001",
   "marketMode": "regular",
   "isMarketHoliday": false,
   "holidayReason": "",
@@ -17,16 +17,385 @@
   "source": "MTS-Engine bridge latest",
   "publishedAt": "",
   "latestSnapshot": "",
-  "timestamp": "2026-12-03T09:31:35.267+09:00",
+  "timestamp": "2026-12-03T11:28:05.293+09:00",
   "scan": {
     "status": "complete",
     "current": 551,
     "total": 551,
     "complete": true,
-    "focusUpdated": "2026-12-03T09:31:35.267+09:00",
-    "watchUpdated": "2026-12-03T09:31:35.267+09:00"
+    "focusUpdated": "2026-12-03T11:28:05.293+09:00",
+    "watchUpdated": "2026-12-03T11:28:05.293+09:00"
   },
   "focus": [
+    {
+      "code": "4684",
+      "name": "オービック",
+      "theme": "",
+      "tradeDirection": "LONG",
+      "stateClassification": "focus",
+      "reason": "watch_entry_completed_5m_confirmed",
+      "score": 71.06,
+      "entry": 6524.0,
+      "sl": 6413.336493507593,
+      "tp": 6759.156782802907,
+      "rr": 2.124971368217426,
+      "shares": null,
+      "currentPrice": 6524.0,
+      "currentPriceValid": true,
+      "currentPriceInvalidReason": null,
+      "lastCompletedClose": 6508.0,
+      "activeFocusPosition": false,
+      "entryPolicyVersion": "confirmed_1h_completed_5m_entry_v2_20260909",
+      "setupDiagnosticLong": {
+        "impulseStrengthATR": 4.042320170538308,
+        "pullbackDepthATR": 0.32144881720282786,
+        "setupType": "FRESH_TREND_PULLBACK",
+        "favorable": true,
+        "g4Passed": true,
+        "g4Reason": null,
+        "g5Passed": false,
+        "g5Reason": "reservation_price_not_applicable",
+        "atrRatio": 0.006647594908877055,
+        "lowVolatility": true,
+        "stage2Reason": "candidate",
+        "stage2Gate": null,
+        "stage2Terminal": "candidate",
+        "stage2EntryMode": "FRESH_TREND_PULLBACK_LONG",
+        "stage2RangePosition": null,
+        "stage2RangeLower": false,
+        "stage2SupportDistanceATR": null,
+        "stage2RoomATR": 4.610642773280873,
+        "stage2RoomBreak": true,
+        "stage2BreakdownRetest": false,
+        "selectionReason": "selected"
+      },
+      "setupDiagnosticShort": {
+        "impulseStrengthATR": null,
+        "pullbackDepthATR": null,
+        "setupType": "RANGE_WATCH",
+        "favorable": false,
+        "g4Passed": null,
+        "g4Reason": null,
+        "g5Passed": null,
+        "g5Reason": null
+      },
+      "directionLabel": "🟢 買い",
+      "stateLabel": "準備完了",
+      "finalActionLabel": "ENTRY",
+      "finalAction": "ENTRY_READY",
+      "promotionHint": "完成5分足でENTRY成立",
+      "effectiveFrom": "2026-09-09T15:30:00+09:00",
+      "watchSelectionPolicyVersion": "confirmed_1h_stop_limit_reservation_v1_20260818",
+      "watchSelectionMethod": "confirmed_hourly_bars_daily_bars_existing_gates_score_capacity",
+      "continuationDiagnostic": {
+        "LONG": {
+          "volumeInput": {
+            "version": "continuation_volume_window_v1",
+            "barCount": 140,
+            "windowCount": 23,
+            "windowStartIndex": 117,
+            "insideCounts": {
+              "positive": 20,
+              "zero": 3
+            },
+            "outsideCounts": {
+              "zero": 16,
+              "positive": 101
+            },
+            "invalidCount": 19,
+            "samples": [
+              {
+                "index": 119,
+                "timestamp": 1795996800.0,
+                "state": "zero",
+                "inVolumeWindow": true
+              },
+              {
+                "index": 126,
+                "timestamp": 1796083200.0,
+                "state": "zero",
+                "inVolumeWindow": true
+              },
+              {
+                "index": 133,
+                "timestamp": 1796169600.0,
+                "state": "zero",
+                "inVolumeWindow": true
+              },
+              {
+                "index": 0,
+                "timestamp": 1793750400.0,
+                "state": "zero",
+                "inVolumeWindow": false
+              },
+              {
+                "index": 14,
+                "timestamp": 1793923200.0,
+                "state": "zero",
+                "inVolumeWindow": false
+              },
+              {
+                "index": 21,
+                "timestamp": 1794182400.0,
+                "state": "zero",
+                "inVolumeWindow": false
+              }
+            ],
+            "samplesTruncated": true,
+            "sourceHash": "1c9b8a74a16f900785b6ba591f91c85d02291eadaaaf78dcd3445950eeaeaea3",
+            "inputHash": "1be7e128fc8e4255ed6ea5ac30057aa3b356920b468363b884474dfb094256c2"
+          },
+          "status": "REJECTED",
+          "reason": "continuation_volume_zero"
+        },
+        "SHORT": {
+          "volumeInput": {
+            "version": "continuation_volume_window_v1",
+            "barCount": 140,
+            "windowCount": 23,
+            "windowStartIndex": 117,
+            "insideCounts": {
+              "positive": 20,
+              "zero": 3
+            },
+            "outsideCounts": {
+              "zero": 16,
+              "positive": 101
+            },
+            "invalidCount": 19,
+            "samples": [
+              {
+                "index": 119,
+                "timestamp": 1795996800.0,
+                "state": "zero",
+                "inVolumeWindow": true
+              },
+              {
+                "index": 126,
+                "timestamp": 1796083200.0,
+                "state": "zero",
+                "inVolumeWindow": true
+              },
+              {
+                "index": 133,
+                "timestamp": 1796169600.0,
+                "state": "zero",
+                "inVolumeWindow": true
+              },
+              {
+                "index": 0,
+                "timestamp": 1793750400.0,
+                "state": "zero",
+                "inVolumeWindow": false
+              },
+              {
+                "index": 14,
+                "timestamp": 1793923200.0,
+                "state": "zero",
+                "inVolumeWindow": false
+              },
+              {
+                "index": 21,
+                "timestamp": 1794182400.0,
+                "state": "zero",
+                "inVolumeWindow": false
+              }
+            ],
+            "samplesTruncated": true,
+            "sourceHash": "1c9b8a74a16f900785b6ba591f91c85d02291eadaaaf78dcd3445950eeaeaea3",
+            "inputHash": "1be7e128fc8e4255ed6ea5ac30057aa3b356920b468363b884474dfb094256c2"
+          },
+          "status": "REJECTED",
+          "reason": "continuation_volume_zero"
+        }
+      },
+      "tp1": 6759.156782802907,
+      "tp2": 6828.32084066197,
+      "tp3": 6966.648956380095,
+      "plannedEntryPrice": 6551.664609225719,
+      "stopTriggerPrice": 6519.0,
+      "entryLowerPrice": 6519.0,
+      "entryUpperPrice": 6551.664609225719,
+      "invalidationPrice": 6501.0,
+      "setupType": "FRESH_TREND_PULLBACK",
+      "setupId": "fresh_trend_pullback_v1_20260731:LONG:1796094000:1796187600:1796191200",
+      "signalATR": 43.55281230095887,
+      "slBasis": "daily_atr_floor",
+      "tpSource": "fresh_structure_or_r",
+      "extension5dPct": 2.28,
+      "peakExtensionATR": 2.2629069455919453,
+      "rangePosition": null,
+      "rangeLower": false,
+      "impulseStrengthATR": 4.042320170538308,
+      "pullbackDepthATR": 0.32144881720282786,
+      "impulsePrice": 6515.0,
+      "impulseBasePrice": 6331.0,
+      "dailyATR": 167.33871607622808,
+      "entryMode": "FRESH_TREND_PULLBACK_LONG",
+      "emaFastHeld": true,
+      "emaMidHeld": true,
+      "watchId": "watch-2c6565368886a1473e59eee6",
+      "watchStartedAt": "2026-12-03T09:00:49+09:00",
+      "watchValidUntil": "2026-12-03T11:30:00+09:00",
+      "watchSourceBarStartAt": "2026-12-02T15:00:00+09:00",
+      "watchSourceBarCloseAt": "2026-12-02T15:30:00+09:00",
+      "watchSourceBarAvailableAt": "2026-12-03T09:00:16+09:00",
+      "watchEntryLowerPrice": 6519.0,
+      "watchEntryUpperPrice": 6551.664609225719,
+      "missingConditions": [],
+      "entryRevalidated": true,
+      "entryRevalidationReason": "completed_5m_close_in_fixed_watch_band",
+      "watchSelectionRankPending": true,
+      "directionSymmetryPolicyVersion": "watch_direction_symmetry_v1_20261002",
+      "earningsEntryGuard": {
+        "policyVersion": "jpx_earnings_previous_business_day_v1_20261115",
+        "blocked": false,
+        "reason": "earnings_schedule_unconfirmed",
+        "calendarStatus": "CACHED",
+        "evaluatedAt": "2026-12-03T10:14:56+09:00",
+        "sourceUrl": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/index.html"
+      },
+      "selectionGuard": {
+        "policyVersion": "focus_cap5_selection_guard_v1_20260930",
+        "trigger": 6519.0,
+        "hourlyClose": 6508.0,
+        "watchStart5mClose": 6508.0,
+        "watchStart5mCloseAt": "2026-12-02T15:25:00+09:00",
+        "watchStart5mFinal": true,
+        "completionEvidenceVersion": "raw_5m_delay_v1",
+        "blocked": false,
+        "reasons": []
+      },
+      "entryFeatureEvidence": {
+        "schemaVersion": "reservation_features_v1_20261025",
+        "code": "4684",
+        "direction": "LONG",
+        "reservationId": "c6778b756eaf13c7888f992f",
+        "values": {
+          "score": 72.57,
+          "setupType": "FRESH_TREND_PULLBACK",
+          "extension5dPct": 1.79
+        },
+        "inputObservedAt": "2026-12-03T00:00:56.405766+00:00",
+        "calculationObservedAt": "2026-12-03T00:00:56.405766+00:00",
+        "availableAt": "2026-12-03T00:00:56.405766+00:00",
+        "source": "hourly_order_policy.new_reservation",
+        "sourceInputCounts": {
+          "hourly": 140,
+          "daily": 60
+        },
+        "sourceInputSha256": "2dbca581c5f3f7029ca76e05b28c0851d527faf4b954db2be37d27d3e0c5edf7",
+        "hourlyReceivedAt": "2026-12-03T09:00:16+09:00",
+        "dailyReceivedAt": null,
+        "timestampBasis": "LOCAL_OBSERVATION_AFTER_CALCULATION",
+        "sha256": "532bb4b4b0c47b00728a4ed51123726d833d2c57c71a38f0cdaf32e06b9d9f97"
+      },
+      "entryFeatureReservationId": "c6778b756eaf13c7888f992f",
+      "displayEntry": 6524.0,
+      "plannedEntry": 6551.664609225719,
+      "entryBasis": "focus_first_detection_price",
+      "entryCapturedAt": "2026-12-03T09:50:00+09:00",
+      "entryQuoteAt": "2026-12-03T09:50:00+09:00",
+      "entryPriceSource": "yahoo_completed_5m_close",
+      "entryEvaluationInterval": "5m",
+      "tradePlanLocked": true,
+      "entryDriftATR": 0.0,
+      "currentPriceQuoteAt": "2026-12-03T09:50:00+09:00",
+      "currentPriceSource": "yahoo_completed_5m_close",
+      "currentPriceAgeSeconds": 1496.603,
+      "currentPriceSession": "morning",
+      "watchEntryPolicyVersion": "confirmed_1h_completed_5m_entry_v2_20260909",
+      "watchEntryReason": "completed_5m_close_in_fixed_watch_band",
+      "freshPullbackPolicyVersion": "fresh_trend_pullback_v1_20260731",
+      "freshTpPolicyVersion": "fresh_pullback_tp_r_v1_20260731",
+      "freshSetupId": "fresh_trend_pullback_v1_20260731:LONG:1796094000:1796187600:1796191200",
+      "pullbackTrigger": 6519.0,
+      "pullbackInvalidation": 6501.0,
+      "actualTriggerChaseATR": 0.11480314900100995,
+      "directionSymmetryEffectiveFrom": "2026-10-02T09:00:00+09:00",
+      "entryGuardPolicyVersion": "focus_cap5_selection_guard_v1_20260930",
+      "entryGuardEffectiveFrom": "2026-09-30T09:00:00+09:00",
+      "rank": 1,
+      "fundamentalNewsDiagnostic": {
+        "pipelineStatus": "PARTIAL",
+        "decisionAsOf": "2026-12-03T11:20:03+09:00",
+        "expiresAt": "2026-12-04T11:20:03+09:00",
+        "sourceExpiresAt": {
+          "tdnet": "2026-12-03T16:00:06+09:00",
+          "generalNews": "2026-12-04T11:20:03+09:00"
+        },
+        "instrumentType": "EQUITY",
+        "coverage": {
+          "tdnet": "PARTIAL_THIRD_PARTY",
+          "financials": "AVAILABLE",
+          "generalNews": "PARTIAL_HEADLINES_ONLY"
+        },
+        "fundamental": {
+          "businessPerformanceView": "UNKNOWN",
+          "comparisonBasis": [
+            "NONE"
+          ],
+          "evidenceConfidence": "UNKNOWN",
+          "financialDataPending": false,
+          "latestFinancials": {
+            "publishedAt": "2026-04-21T15:30:00+09:00",
+            "firstObservedAt": "2026-12-03T11:20:03+09:00",
+            "sourceRevision": "20260420506584",
+            "documentType": "FYFinancialStatements_Consolidated_JP",
+            "fiscalYearEnd": "2026-03-31 00:00:00",
+            "netSales": 135209000000.0,
+            "operatingProfit": 88823000000.0,
+            "ordinaryProfit": 104779000000.0,
+            "profit": 75191000000.0,
+            "forecastOperatingProfit": null,
+            "isReitDocument": false
+          }
+        },
+        "news": {
+          "shortHorizonPriceBias": "UNKNOWN",
+          "horizon": "DAYS_1_5",
+          "evidenceConfidence": "UNKNOWN",
+          "fetchStatus": "OK",
+          "directCount": 0,
+          "sectorCount": 0,
+          "macroCount": 0,
+          "themeOnly": false,
+          "phase": "DIRECT_TDNET_PLUS_GENERAL_NEWS_RULES"
+        },
+        "topReasons": [],
+        "provenance": {
+          "evidenceRefs": [],
+          "inputManifestHash": "sha256:d41cde4b88a6dcd872c7df32185ac0633a7fb82741932133e740a066f2bd8930",
+          "analysisRevision": "sha256:d41cde4b88a6dcd872c7df32185ac0633a7fb82741932133e740a066f2bd8930",
+          "ruleVersion": "fundamental_news_rules_v2",
+          "retrievalProvider": "FUNDAAPP_TDNET_AND_GOOGLE_NEWS_RSS",
+          "newsPolicyVersion": "news_phase2_policy_20260716_1"
+        },
+        "schemaVersion": "fundamental_news_diagnostic_v1",
+        "advisoryOnly": true,
+        "composite": {
+          "shortHorizonPriceBias": "UNKNOWN",
+          "directionRelation": "UNKNOWN",
+          "evidenceConfidence": "UNKNOWN",
+          "ruleVersion": "fundamental_news_rules_v2"
+        },
+        "advisory": {
+          "code": "REVIEW_REQUIRED",
+          "label": "要確認",
+          "description": "情報不足・期限切れ・取得状態を確認してください"
+        }
+      },
+      "shortTradeCaution": "",
+      "shortEntryCaution": "",
+      "shortExitRuleText": "",
+      "shortAvailabilityWarning": "",
+      "displayEntryText": "6524.0",
+      "displayRiskText": "押し目買い待ち",
+      "displayTargetText": "6759.156782802907",
+      "displayDirectionBadge": "🟢 買い",
+      "notificationDirectionText": "🟢 買いFocus：4684 オービック 6524.0",
+      "viewerDirectionText": "方向：🟢 買い"
+    },
     {
       "code": "6861",
       "name": "キーエンス",
@@ -315,14 +684,14 @@
       "directionSymmetryEffectiveFrom": "2026-10-02T09:00:00+09:00",
       "entryGuardPolicyVersion": "focus_cap5_selection_guard_v1_20260930",
       "entryGuardEffectiveFrom": "2026-09-30T09:00:00+09:00",
-      "rank": 1,
+      "rank": 2,
       "fundamentalNewsDiagnostic": {
         "pipelineStatus": "PARTIAL",
-        "decisionAsOf": "2026-12-03T09:20:03+09:00",
-        "expiresAt": "2026-12-04T09:20:03+09:00",
+        "decisionAsOf": "2026-12-03T11:20:03+09:00",
+        "expiresAt": "2026-12-04T11:20:03+09:00",
         "sourceExpiresAt": {
           "tdnet": "2026-12-03T16:00:06+09:00",
-          "generalNews": "2026-12-04T09:20:03+09:00"
+          "generalNews": "2026-12-04T11:20:03+09:00"
         },
         "instrumentType": "EQUITY",
         "coverage": {
@@ -339,7 +708,7 @@
           "financialDataPending": false,
           "latestFinancials": {
             "publishedAt": "2026-04-24T16:00:00+09:00",
-            "firstObservedAt": "2026-12-03T09:20:03+09:00",
+            "firstObservedAt": "2026-12-03T11:20:03+09:00",
             "sourceRevision": "20260418506301",
             "documentType": "FYFinancialStatements_Consolidated_JP",
             "fiscalYearEnd": "2026-03-20 00:00:00",
@@ -365,8 +734,8 @@
         "topReasons": [],
         "provenance": {
           "evidenceRefs": [],
-          "inputManifestHash": "sha256:6e5f0747eacde3642ad9243625f21e98fc8c7ecf20238df6997c54bd358ff5ee",
-          "analysisRevision": "sha256:6e5f0747eacde3642ad9243625f21e98fc8c7ecf20238df6997c54bd358ff5ee",
+          "inputManifestHash": "sha256:de3fe4b60adb5aa5375ffe2a7d8786279a9e9277eccc3fd0504261cb0d28a581",
+          "analysisRevision": "sha256:de3fe4b60adb5aa5375ffe2a7d8786279a9e9277eccc3fd0504261cb0d28a581",
           "ruleVersion": "fundamental_news_rules_v2",
           "retrievalProvider": "FUNDAAPP_TDNET_AND_GOOGLE_NEWS_RSS",
           "newsPolicyVersion": "news_phase2_policy_20260716_1"
@@ -394,375 +763,6 @@
       "displayTargetText": "15968.137757126744",
       "displayDirectionBadge": "🟢 買い",
       "notificationDirectionText": "🟢 買いFocus：6861 キーエンス 15240.0",
-      "viewerDirectionText": "方向：🟢 買い"
-    },
-    {
-      "code": "6770",
-      "name": "アルプスアルパイン",
-      "theme": "",
-      "tradeDirection": "LONG",
-      "stateClassification": "focus",
-      "reason": "watch_entry_completed_5m_confirmed",
-      "score": 67.26,
-      "entry": 1980.5,
-      "sl": 1937.4510489380161,
-      "tp": 2071.9949195492777,
-      "rr": 2.125369313123079,
-      "shares": null,
-      "currentPrice": 1980.5,
-      "currentPriceValid": true,
-      "currentPriceInvalidReason": null,
-      "lastCompletedClose": 1977.0,
-      "activeFocusPosition": false,
-      "entryPolicyVersion": "confirmed_1h_completed_5m_entry_v2_20260909",
-      "setupDiagnosticLong": {
-        "impulseStrengthATR": 2.993548130549222,
-        "pullbackDepthATR": 0.7321230732071027,
-        "setupType": "FRESH_TREND_PULLBACK",
-        "favorable": true,
-        "g4Passed": true,
-        "g4Reason": null,
-        "g5Passed": false,
-        "g5Reason": "reservation_price_not_applicable",
-        "atrRatio": 0.0075453388179876155,
-        "lowVolatility": true,
-        "stage2Reason": "candidate",
-        "stage2Gate": null,
-        "stage2Terminal": "candidate",
-        "stage2EntryMode": "FRESH_TREND_PULLBACK_LONG",
-        "stage2RangePosition": null,
-        "stage2RangeLower": false,
-        "stage2SupportDistanceATR": null,
-        "stage2RoomATR": 5.27018562790085,
-        "stage2RoomBreak": true,
-        "stage2BreakdownRetest": false,
-        "selectionReason": "selected"
-      },
-      "setupDiagnosticShort": {
-        "impulseStrengthATR": null,
-        "pullbackDepthATR": null,
-        "setupType": "RANGE_WATCH",
-        "favorable": false,
-        "g4Passed": null,
-        "g4Reason": null,
-        "g5Passed": null,
-        "g5Reason": null
-      },
-      "directionLabel": "🟢 買い",
-      "stateLabel": "準備完了",
-      "finalActionLabel": "ENTRY",
-      "finalAction": "ENTRY_READY",
-      "promotionHint": "完成5分足でENTRY成立",
-      "effectiveFrom": "2026-09-09T15:30:00+09:00",
-      "watchSelectionPolicyVersion": "confirmed_1h_stop_limit_reservation_v1_20260818",
-      "watchSelectionMethod": "confirmed_hourly_bars_daily_bars_existing_gates_score_capacity",
-      "continuationDiagnostic": {
-        "LONG": {
-          "volumeInput": {
-            "version": "continuation_volume_window_v1",
-            "barCount": 133,
-            "windowCount": 23,
-            "windowStartIndex": 110,
-            "insideCounts": {
-              "positive": 20,
-              "zero": 3
-            },
-            "outsideCounts": {
-              "zero": 15,
-              "positive": 95
-            },
-            "invalidCount": 18,
-            "samples": [
-              {
-                "index": 112,
-                "timestamp": 1795564800.0,
-                "state": "zero",
-                "inVolumeWindow": true
-              },
-              {
-                "index": 119,
-                "timestamp": 1795651200.0,
-                "state": "zero",
-                "inVolumeWindow": true
-              },
-              {
-                "index": 126,
-                "timestamp": 1795737600.0,
-                "state": "zero",
-                "inVolumeWindow": true
-              },
-              {
-                "index": 0,
-                "timestamp": 1793318400.0,
-                "state": "zero",
-                "inVolumeWindow": false
-              },
-              {
-                "index": 7,
-                "timestamp": 1793577600.0,
-                "state": "zero",
-                "inVolumeWindow": false
-              },
-              {
-                "index": 14,
-                "timestamp": 1793750400.0,
-                "state": "zero",
-                "inVolumeWindow": false
-              }
-            ],
-            "samplesTruncated": true,
-            "sourceHash": "8885bf61f7cd6c7659acd3562a37b10e7fbcb817a3bc2d6c2c10ebae652e6c7f",
-            "inputHash": "2ecee710f852f50982bc2bca04a9c9fc3b2d9c8ed1ff23b9d4d7067442486a7f"
-          },
-          "status": "REJECTED",
-          "reason": "continuation_volume_zero"
-        },
-        "SHORT": {
-          "volumeInput": {
-            "version": "continuation_volume_window_v1",
-            "barCount": 133,
-            "windowCount": 23,
-            "windowStartIndex": 110,
-            "insideCounts": {
-              "positive": 20,
-              "zero": 3
-            },
-            "outsideCounts": {
-              "zero": 15,
-              "positive": 95
-            },
-            "invalidCount": 18,
-            "samples": [
-              {
-                "index": 112,
-                "timestamp": 1795564800.0,
-                "state": "zero",
-                "inVolumeWindow": true
-              },
-              {
-                "index": 119,
-                "timestamp": 1795651200.0,
-                "state": "zero",
-                "inVolumeWindow": true
-              },
-              {
-                "index": 126,
-                "timestamp": 1795737600.0,
-                "state": "zero",
-                "inVolumeWindow": true
-              },
-              {
-                "index": 0,
-                "timestamp": 1793318400.0,
-                "state": "zero",
-                "inVolumeWindow": false
-              },
-              {
-                "index": 7,
-                "timestamp": 1793577600.0,
-                "state": "zero",
-                "inVolumeWindow": false
-              },
-              {
-                "index": 14,
-                "timestamp": 1793750400.0,
-                "state": "zero",
-                "inVolumeWindow": false
-              }
-            ],
-            "samplesTruncated": true,
-            "sourceHash": "8885bf61f7cd6c7659acd3562a37b10e7fbcb817a3bc2d6c2c10ebae652e6c7f",
-            "inputHash": "2ecee710f852f50982bc2bca04a9c9fc3b2d9c8ed1ff23b9d4d7067442486a7f"
-          },
-          "status": "REJECTED",
-          "reason": "continuation_volume_zero"
-        }
-      },
-      "tp1": 2071.9949195492777,
-      "tp2": 2098.90369367153,
-      "tp3": 2152.721241916035,
-      "plannedEntryPrice": 1991.2685971825208,
-      "stopTriggerPrice": 1980.0,
-      "entryLowerPrice": 1980.0,
-      "entryUpperPrice": 1991.2685971825208,
-      "invalidationPrice": 1974.5,
-      "setupType": "FRESH_TREND_PULLBACK",
-      "setupId": "fresh_trend_pullback_v1_20260731:LONG:1795654800:1795748400:1795759200",
-      "signalATR": 15.024796243361019,
-      "slBasis": "daily_atr_floor",
-      "tpSource": "fresh_structure_or_r",
-      "extension5dPct": 3.23,
-      "peakExtensionATR": 2.235101650239508,
-      "rangePosition": null,
-      "rangeLower": false,
-      "impulseStrengthATR": 2.993548130549222,
-      "pullbackDepthATR": 0.7321230732071027,
-      "impulsePrice": 1985.5,
-      "impulseBasePrice": 1935.0,
-      "dailyATR": 65.98622101991658,
-      "entryMode": "FRESH_TREND_PULLBACK_LONG",
-      "emaFastHeld": true,
-      "emaMidHeld": true,
-      "watchId": "watch-0770e333f3342d3d86b0fe7e",
-      "watchStartedAt": "2026-11-30T09:04:50+09:00",
-      "watchValidUntil": "2026-11-30T11:30:00+09:00",
-      "watchSourceBarStartAt": "2026-11-27T15:00:00+09:00",
-      "watchSourceBarCloseAt": "2026-11-27T15:30:00+09:00",
-      "watchSourceBarAvailableAt": "2026-11-30T09:04:31+09:00",
-      "watchEntryLowerPrice": 1980.0,
-      "watchEntryUpperPrice": 1991.2685971825208,
-      "missingConditions": [],
-      "entryRevalidated": true,
-      "entryRevalidationReason": "completed_5m_close_in_fixed_watch_band",
-      "watchSelectionRankPending": true,
-      "directionSymmetryPolicyVersion": "watch_direction_symmetry_v1_20261002",
-      "earningsEntryGuard": {
-        "policyVersion": "jpx_earnings_previous_business_day_v1_20261115",
-        "blocked": false,
-        "reason": "earnings_schedule_unconfirmed",
-        "calendarStatus": "CACHED",
-        "evaluatedAt": "2026-11-30T09:35:20+09:00",
-        "sourceUrl": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/index.html"
-      },
-      "selectionGuard": {
-        "policyVersion": "focus_cap5_selection_guard_v1_20260930",
-        "trigger": 1980.0,
-        "hourlyClose": 1977.0,
-        "watchStart5mClose": 1977.0,
-        "watchStart5mCloseAt": "2026-11-27T15:25:00+09:00",
-        "watchStart5mFinal": true,
-        "completionEvidenceVersion": "raw_5m_delay_v1",
-        "blocked": false,
-        "reasons": []
-      },
-      "entryFeatureEvidence": {
-        "schemaVersion": "reservation_features_v1_20261025",
-        "code": "6770",
-        "direction": "LONG",
-        "reservationId": "50756151fc0482766a890ba5",
-        "values": {
-          "score": 67.18,
-          "setupType": "FRESH_TREND_PULLBACK",
-          "extension5dPct": 3.26
-        },
-        "inputObservedAt": "2026-11-30T00:05:00.584809+00:00",
-        "calculationObservedAt": "2026-11-30T00:05:00.584809+00:00",
-        "availableAt": "2026-11-30T00:05:00.584809+00:00",
-        "source": "hourly_order_policy.new_reservation",
-        "sourceInputCounts": {
-          "hourly": 133,
-          "daily": 60
-        },
-        "sourceInputSha256": "5014761a757703f3936234e3e5a89c5550a17a6c5243b024e804ad1cd504f71e",
-        "hourlyReceivedAt": "2026-11-30T09:04:31+09:00",
-        "dailyReceivedAt": null,
-        "timestampBasis": "LOCAL_OBSERVATION_AFTER_CALCULATION",
-        "sha256": "7e11178739557abbe4af8f8c190d787115ae7aa538434f23935a131054176dbc"
-      },
-      "entryFeatureReservationId": "50756151fc0482766a890ba5",
-      "displayEntry": 1980.5,
-      "plannedEntry": 1991.2685971825208,
-      "entryBasis": "focus_first_detection_price",
-      "entryCapturedAt": "2026-11-30T09:15:00+09:00",
-      "entryQuoteAt": "2026-11-30T09:15:00+09:00",
-      "entryPriceSource": "yahoo_completed_5m_close",
-      "entryEvaluationInterval": "5m",
-      "tradePlanLocked": true,
-      "entryDriftATR": 0.0,
-      "currentPriceQuoteAt": "2026-11-30T09:15:00+09:00",
-      "currentPriceSource": "yahoo_completed_5m_close",
-      "currentPriceAgeSeconds": 1220.535,
-      "currentPriceSession": "morning",
-      "watchEntryPolicyVersion": "confirmed_1h_completed_5m_entry_v2_20260909",
-      "watchEntryReason": "completed_5m_close_in_fixed_watch_band",
-      "freshPullbackPolicyVersion": "fresh_trend_pullback_v1_20260731",
-      "freshTpPolicyVersion": "fresh_pullback_tp_r_v1_20260731",
-      "freshSetupId": "fresh_trend_pullback_v1_20260731:LONG:1795654800:1795748400:1795759200",
-      "pullbackTrigger": 1980.0,
-      "pullbackInvalidation": 1974.5,
-      "actualTriggerChaseATR": 0.033278321509413754,
-      "directionSymmetryEffectiveFrom": "2026-10-02T09:00:00+09:00",
-      "entryGuardPolicyVersion": "focus_cap5_selection_guard_v1_20260930",
-      "entryGuardEffectiveFrom": "2026-09-30T09:00:00+09:00",
-      "rank": 2,
-      "fundamentalNewsDiagnostic": {
-        "pipelineStatus": "PARTIAL",
-        "decisionAsOf": "2026-12-03T09:20:03+09:00",
-        "expiresAt": "2026-12-04T09:20:03+09:00",
-        "sourceExpiresAt": {
-          "tdnet": "2026-12-03T16:00:06+09:00",
-          "generalNews": "2026-12-04T09:20:03+09:00"
-        },
-        "instrumentType": "EQUITY",
-        "coverage": {
-          "tdnet": "PARTIAL_THIRD_PARTY",
-          "financials": "AVAILABLE",
-          "generalNews": "PARTIAL_HEADLINES_ONLY"
-        },
-        "fundamental": {
-          "businessPerformanceView": "UNKNOWN",
-          "comparisonBasis": [
-            "NONE"
-          ],
-          "evidenceConfidence": "UNKNOWN",
-          "financialDataPending": false,
-          "latestFinancials": {
-            "publishedAt": "2026-04-30T15:30:00+09:00",
-            "firstObservedAt": "2026-12-03T09:20:03+09:00",
-            "sourceRevision": "20260428514012",
-            "documentType": "FYFinancialStatements_Consolidated_JP",
-            "fiscalYearEnd": "2026-03-31 00:00:00",
-            "netSales": 1019459000000.0,
-            "operatingProfit": 42043000000.0,
-            "ordinaryProfit": 49141000000.0,
-            "profit": 26879000000.0,
-            "forecastOperatingProfit": null,
-            "isReitDocument": false
-          }
-        },
-        "news": {
-          "shortHorizonPriceBias": "UNKNOWN",
-          "horizon": "DAYS_1_5",
-          "evidenceConfidence": "UNKNOWN",
-          "fetchStatus": "OK",
-          "directCount": 0,
-          "sectorCount": 0,
-          "macroCount": 0,
-          "themeOnly": false,
-          "phase": "DIRECT_TDNET_PLUS_GENERAL_NEWS_RULES"
-        },
-        "topReasons": [],
-        "provenance": {
-          "evidenceRefs": [],
-          "inputManifestHash": "sha256:31f63502704dc1328d77dfbf803ce1d7d8492f929749c08d34b5e04986b1a215",
-          "analysisRevision": "sha256:31f63502704dc1328d77dfbf803ce1d7d8492f929749c08d34b5e04986b1a215",
-          "ruleVersion": "fundamental_news_rules_v2",
-          "retrievalProvider": "FUNDAAPP_TDNET_AND_GOOGLE_NEWS_RSS",
-          "newsPolicyVersion": "news_phase2_policy_20260716_1"
-        },
-        "schemaVersion": "fundamental_news_diagnostic_v1",
-        "advisoryOnly": true,
-        "composite": {
-          "shortHorizonPriceBias": "UNKNOWN",
-          "directionRelation": "UNKNOWN",
-          "evidenceConfidence": "UNKNOWN",
-          "ruleVersion": "fundamental_news_rules_v2"
-        },
-        "advisory": {
-          "code": "REVIEW_REQUIRED",
-          "label": "要確認",
-          "description": "情報不足・期限切れ・取得状態を確認してください"
-        }
-      },
-      "shortTradeCaution": "",
-      "shortEntryCaution": "",
-      "shortExitRuleText": "",
-      "shortAvailabilityWarning": "",
-      "displayEntryText": "1980.5",
-      "displayRiskText": "押し目買い待ち",
-      "displayTargetText": "2071.9949195492777",
-      "displayDirectionBadge": "🟢 買い",
-      "notificationDirectionText": "🟢 買いFocus：6770 アルプスアルパイン 1980.5",
       "viewerDirectionText": "方向：🟢 買い"
     },
     {
@@ -1056,11 +1056,11 @@
       "rank": 3,
       "fundamentalNewsDiagnostic": {
         "pipelineStatus": "PARTIAL",
-        "decisionAsOf": "2026-12-03T09:20:03+09:00",
-        "expiresAt": "2026-12-04T09:20:03+09:00",
+        "decisionAsOf": "2026-12-03T11:20:03+09:00",
+        "expiresAt": "2026-12-04T11:20:03+09:00",
         "sourceExpiresAt": {
           "tdnet": "2026-12-03T16:00:06+09:00",
-          "generalNews": "2026-12-04T09:20:03+09:00"
+          "generalNews": "2026-12-04T11:20:03+09:00"
         },
         "instrumentType": "EQUITY",
         "coverage": {
@@ -1077,7 +1077,7 @@
           "financialDataPending": false,
           "latestFinancials": {
             "publishedAt": "2026-05-12T18:00:00+09:00",
-            "firstObservedAt": "2026-12-03T09:20:03+09:00",
+            "firstObservedAt": "2026-12-03T11:20:03+09:00",
             "sourceRevision": "20260511523365",
             "documentType": "FYFinancialStatements_Consolidated_JP",
             "fiscalYearEnd": "2026-03-31 00:00:00",
@@ -1103,8 +1103,8 @@
         "topReasons": [],
         "provenance": {
           "evidenceRefs": [],
-          "inputManifestHash": "sha256:65418f3ef9fba8aa5b99ce4b14f8e70c17571893569ff28851541dbe6992fcd9",
-          "analysisRevision": "sha256:65418f3ef9fba8aa5b99ce4b14f8e70c17571893569ff28851541dbe6992fcd9",
+          "inputManifestHash": "sha256:96b9fc004960dbbffaa9badb51aff764621e9196f69b543f16d1d87dd4f55684",
+          "analysisRevision": "sha256:96b9fc004960dbbffaa9badb51aff764621e9196f69b543f16d1d87dd4f55684",
           "ruleVersion": "fundamental_news_rules_v2",
           "retrievalProvider": "FUNDAAPP_TDNET_AND_GOOGLE_NEWS_RSS",
           "newsPolicyVersion": "news_phase2_policy_20260716_1"
@@ -1425,11 +1425,11 @@
       "rank": 4,
       "fundamentalNewsDiagnostic": {
         "pipelineStatus": "PARTIAL",
-        "decisionAsOf": "2026-12-03T09:20:03+09:00",
-        "expiresAt": "2026-12-04T09:20:03+09:00",
+        "decisionAsOf": "2026-12-03T11:20:03+09:00",
+        "expiresAt": "2026-12-04T11:20:03+09:00",
         "sourceExpiresAt": {
           "tdnet": "2026-12-03T16:00:06+09:00",
-          "generalNews": "2026-12-04T09:20:03+09:00"
+          "generalNews": "2026-12-04T11:20:03+09:00"
         },
         "instrumentType": "EQUITY",
         "coverage": {
@@ -1446,7 +1446,7 @@
           "financialDataPending": false,
           "latestFinancials": {
             "publishedAt": "2026-05-14T15:30:00+09:00",
-            "firstObservedAt": "2026-12-03T09:20:03+09:00",
+            "firstObservedAt": "2026-12-03T11:20:03+09:00",
             "sourceRevision": "20260514533735",
             "documentType": "FYFinancialStatements_Consolidated_IFRS",
             "fiscalYearEnd": "2026-03-31 00:00:00",
@@ -1472,8 +1472,8 @@
         "topReasons": [],
         "provenance": {
           "evidenceRefs": [],
-          "inputManifestHash": "sha256:52a86581455224d36d9820ed14412d6c1d198e407fb6d5445b1da0dc58043ac4",
-          "analysisRevision": "sha256:52a86581455224d36d9820ed14412d6c1d198e407fb6d5445b1da0dc58043ac4",
+          "inputManifestHash": "sha256:ea118228552fd7a8a609fde26d42ebffddd2174486c6c01c6bc1dff9fd3b3c27",
+          "analysisRevision": "sha256:ea118228552fd7a8a609fde26d42ebffddd2174486c6c01c6bc1dff9fd3b3c27",
           "ruleVersion": "fundamental_news_rules_v2",
           "retrievalProvider": "FUNDAAPP_TDNET_AND_GOOGLE_NEWS_RSS",
           "newsPolicyVersion": "news_phase2_policy_20260716_1"
@@ -1795,11 +1795,11 @@
       "rank": 5,
       "fundamentalNewsDiagnostic": {
         "pipelineStatus": "PARTIAL",
-        "decisionAsOf": "2026-12-03T09:20:03+09:00",
-        "expiresAt": "2026-12-04T09:20:03+09:00",
+        "decisionAsOf": "2026-12-03T11:20:03+09:00",
+        "expiresAt": "2026-12-04T11:20:03+09:00",
         "sourceExpiresAt": {
           "tdnet": "2026-12-03T16:00:06+09:00",
-          "generalNews": "2026-12-04T09:20:03+09:00"
+          "generalNews": "2026-12-04T11:20:03+09:00"
         },
         "instrumentType": "EQUITY",
         "coverage": {
@@ -1816,7 +1816,7 @@
           "financialDataPending": false,
           "latestFinancials": {
             "publishedAt": "2026-04-30T15:30:00+09:00",
-            "firstObservedAt": "2026-12-03T09:20:03+09:00",
+            "firstObservedAt": "2026-12-03T11:20:03+09:00",
             "sourceRevision": "20260430514461",
             "documentType": "FYFinancialStatements_Consolidated_IFRS",
             "fiscalYearEnd": "2026-03-31 00:00:00",
@@ -1842,8 +1842,8 @@
         "topReasons": [],
         "provenance": {
           "evidenceRefs": [],
-          "inputManifestHash": "sha256:5d39a27136f82f37c46ae799276aa971feee904d7812e7c969438fbe353bc257",
-          "analysisRevision": "sha256:5d39a27136f82f37c46ae799276aa971feee904d7812e7c969438fbe353bc257",
+          "inputManifestHash": "sha256:5cee317c985522a790c650760955af09e4f2828f36f2ac4c103097a3d4d9fef8",
+          "analysisRevision": "sha256:5cee317c985522a790c650760955af09e4f2828f36f2ac4c103097a3d4d9fef8",
           "ruleVersion": "fundamental_news_rules_v2",
           "retrievalProvider": "FUNDAAPP_TDNET_AND_GOOGLE_NEWS_RSS",
           "newsPolicyVersion": "news_phase2_policy_20260716_1"
@@ -1876,34 +1876,34 @@
   ],
   "watch": [
     {
-      "code": "4704",
-      "name": "トレンドマイクロ",
+      "code": "7984",
+      "name": "コクヨ",
       "theme": "",
       "tradeDirection": "LONG",
       "stateClassification": "watch",
-      "reason": "watch_selected_at_or_above_trigger",
-      "score": 73.6,
+      "reason": "watch_5m_selection_completion_unproven",
+      "score": 74.34,
       "entry": null,
-      "sl": 7600.333428028595,
-      "tp": 8163.6482351856375,
-      "rr": 1.500000000000002,
+      "sl": 886.114643330426,
+      "tp": 922.2706015658094,
+      "rr": 1.5,
       "shares": null,
       "currentPrice": null,
       "currentPriceValid": false,
       "currentPriceInvalidReason": "current_price_not_required_for_watch_selection",
-      "lastCompletedClose": 7861.0,
+      "lastCompletedClose": 894.2000122070312,
       "activeFocusPosition": false,
       "entryPolicyVersion": "confirmed_1h_completed_5m_entry_v2_20260909",
       "setupDiagnosticLong": {
-        "impulseStrengthATR": 2.568550516165831,
-        "pullbackDepthATR": 1.3023029205476095,
+        "impulseStrengthATR": 4.0203372573177605,
+        "pullbackDepthATR": 1.1314916394778405,
         "setupType": "FRESH_TREND_PULLBACK",
         "favorable": true,
         "g4Passed": true,
         "g4Reason": null,
         "g5Passed": false,
         "g5Reason": "reservation_price_not_applicable",
-        "atrRatio": 0.00880170365632337,
+        "atrRatio": 0.005888152330583231,
         "lowVolatility": true,
         "stage2Reason": "candidate",
         "stage2Gate": null,
@@ -1912,7 +1912,7 @@
         "stage2RangePosition": null,
         "stage2RangeLower": false,
         "stage2SupportDistanceATR": null,
-        "stage2RoomATR": 4.906985063624026,
+        "stage2RoomATR": 4.091016446064631,
         "stage2RoomBreak": true,
         "stage2BreakdownRetest": false,
         "selectionReason": "selected"
@@ -1929,9 +1929,9 @@
       },
       "directionLabel": "🟢 買い",
       "stateLabel": "買い / 条件待ち",
-      "finalActionLabel": "選定時トリガー超過（ENTRY不可）",
+      "finalActionLabel": "ENTRY待ち",
       "finalAction": "WAIT",
-      "promotionHint": "選定時点で価格が既にトリガー以上: この選定ではENTRYしない",
+      "promotionHint": "完成5分足がENTRY帯で確定すればENTRY",
       "effectiveFrom": "2026-09-09T15:30:00+09:00",
       "watchSelectionPolicyVersion": "confirmed_1h_stop_limit_reservation_v1_20260818",
       "watchSelectionMethod": "confirmed_hourly_bars_daily_bars_existing_gates_score_capacity",
@@ -1939,16 +1939,16 @@
         "LONG": {
           "volumeInput": {
             "version": "continuation_volume_window_v1",
-            "barCount": 140,
+            "barCount": 142,
             "windowCount": 23,
-            "windowStartIndex": 117,
+            "windowStartIndex": 119,
             "insideCounts": {
-              "positive": 20,
-              "zero": 3
+              "zero": 3,
+              "positive": 20
             },
             "outsideCounts": {
               "zero": 16,
-              "positive": 101
+              "positive": 103
             },
             "invalidCount": 19,
             "samples": [
@@ -1990,8 +1990,8 @@
               }
             ],
             "samplesTruncated": true,
-            "sourceHash": "df5ad613fb64b234f3a4c18f77646d723d6b13378f17c29853995ac622124dc7",
-            "inputHash": "faac335017997bc0a9dd7f6d9a9a578015acd5dd6e34161910d3930adedab431"
+            "sourceHash": "c5da003acad7c9b0ddd859454107b6a11136f334cd8fa86a9e9dd8de0222ade6",
+            "inputHash": "1647c9e1608609eeb993ad9d7be6729272184dea5e5526232f38a14fcf2169e3"
           },
           "status": "REJECTED",
           "reason": "continuation_volume_zero"
@@ -1999,16 +1999,16 @@
         "SHORT": {
           "volumeInput": {
             "version": "continuation_volume_window_v1",
-            "barCount": 140,
+            "barCount": 142,
             "windowCount": 23,
-            "windowStartIndex": 117,
+            "windowStartIndex": 119,
             "insideCounts": {
-              "positive": 20,
-              "zero": 3
+              "zero": 3,
+              "positive": 20
             },
             "outsideCounts": {
               "zero": 16,
-              "positive": 101
+              "positive": 103
             },
             "invalidCount": 19,
             "samples": [
@@ -2050,51 +2050,51 @@
               }
             ],
             "samplesTruncated": true,
-            "sourceHash": "df5ad613fb64b234f3a4c18f77646d723d6b13378f17c29853995ac622124dc7",
-            "inputHash": "faac335017997bc0a9dd7f6d9a9a578015acd5dd6e34161910d3930adedab431"
+            "sourceHash": "c5da003acad7c9b0ddd859454107b6a11136f334cd8fa86a9e9dd8de0222ade6",
+            "inputHash": "1647c9e1608609eeb993ad9d7be6729272184dea5e5526232f38a14fcf2169e3"
           },
           "status": "REJECTED",
           "reason": "continuation_volume_zero"
         }
       },
-      "tp1": 8163.6482351856375,
-      "tp2": 8276.311196617045,
-      "tp3": 8501.637119479863,
-      "plannedEntryPrice": 7825.659350891412,
-      "stopTriggerPrice": 7774.0,
-      "entryLowerPrice": 7774.0,
-      "entryUpperPrice": 7825.659350891412,
-      "invalidationPrice": 7712.0,
+      "tp1": 922.2706015658094,
+      "tp2": 929.5017932128861,
+      "tp3": 943.9641765070395,
+      "plannedEntryPrice": 900.5770266245794,
+      "stopTriggerPrice": 896.5999755859375,
+      "entryLowerPrice": 896.5999755859375,
+      "entryUpperPrice": 900.5770266245794,
+      "invalidationPrice": 893.5,
       "setupType": "FRESH_TREND_PULLBACK",
-      "setupId": "fresh_trend_pullback_v1_20260731:LONG:1796086800:1796169600:1796180400",
-      "signalATR": 68.87913452188211,
+      "setupId": "fresh_trend_pullback_v1_20260731:LONG:1796086800:1796256000:1796259600",
+      "signalATR": 5.3027347181892335,
       "slBasis": "daily_atr_floor",
       "tpSource": "fresh_structure_or_r",
-      "extension5dPct": 1.64,
-      "peakExtensionATR": 1.9758466353490989,
+      "extension5dPct": 0.59,
+      "peakExtensionATR": 1.7647702406483643,
       "rangePosition": null,
       "rangeLower": false,
-      "impulseStrengthATR": 2.568550516165831,
-      "pullbackDepthATR": 1.3023029205476095,
-      "impulsePrice": 7802.0,
-      "impulseBasePrice": 7604.0,
-      "dailyATR": 281.657403578521,
+      "impulseStrengthATR": 4.0203372573177605,
+      "pullbackDepthATR": 1.1314916394778405,
+      "impulsePrice": 899.5,
+      "impulseBasePrice": 877.5,
+      "dailyATR": 18.07797911769167,
       "entryMode": "FRESH_TREND_PULLBACK_LONG",
       "emaFastHeld": true,
       "emaMidHeld": true,
-      "watchId": "watch-428cf23479ce1b72d9cc2d5c",
-      "watchStartedAt": "2026-12-03T09:19:16+09:00",
+      "watchId": "watch-8be7bb756c51f615da12eb2a",
+      "watchStartedAt": "2026-12-03T11:21:55+09:00",
       "watchValidUntil": "2026-12-03T11:30:00+09:00",
-      "watchSourceBarStartAt": "2026-12-02T15:00:00+09:00",
-      "watchSourceBarCloseAt": "2026-12-02T15:30:00+09:00",
-      "watchSourceBarAvailableAt": "2026-12-03T09:18:42+09:00",
-      "watchEntryLowerPrice": 7774.0,
-      "watchEntryUpperPrice": 7825.659350891412,
+      "watchSourceBarStartAt": "2026-12-03T10:00:00+09:00",
+      "watchSourceBarCloseAt": "2026-12-03T11:00:00+09:00",
+      "watchSourceBarAvailableAt": "2026-12-03T11:21:43+09:00",
+      "watchEntryLowerPrice": 896.5999755859375,
+      "watchEntryUpperPrice": 900.5770266245794,
       "missingConditions": [
-        "watch_selected_at_or_above_trigger"
+        "watch_5m_selection_completion_unproven"
       ],
       "entryRevalidated": false,
-      "entryRevalidationReason": "watch_selected_at_or_above_trigger",
+      "entryRevalidationReason": "watch_5m_selection_completion_unproven",
       "watchSelectionRankPending": true,
       "rank": 1,
       "directionSymmetryPolicyVersion": "watch_direction_symmetry_v1_20261002",
@@ -2103,29 +2103,27 @@
         "blocked": false,
         "reason": "earnings_schedule_unconfirmed",
         "calendarStatus": "CACHED",
-        "evaluatedAt": "2026-12-03T09:31:58+09:00",
+        "evaluatedAt": "2026-12-03T11:28:29+09:00",
         "sourceUrl": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/index.html"
       },
       "selectionGuard": {
         "policyVersion": "focus_cap5_selection_guard_v1_20260930",
-        "trigger": 7774.0,
-        "hourlyClose": 7861.0,
+        "trigger": 896.5999755859375,
+        "hourlyClose": 894.2000122070312,
         "watchStart5mClose": null,
         "watchStart5mCloseAt": null,
         "watchStart5mFinal": false,
         "completionEvidenceVersion": "raw_5m_delay_v1",
-        "blocked": true,
-        "reasons": [
-          "hourly_close_at_or_above_trigger"
-        ]
+        "blocked": false,
+        "reasons": []
       },
       "marketGateBlocked": false,
       "watchEntryPolicyVersion": "confirmed_1h_completed_5m_entry_v2_20260909",
       "currentPrice1mDiagnostic": {
-        "currentPrice": 7702.0,
-        "currentPriceQuoteAt": "2026-12-03T09:19:13+09:00",
+        "currentPrice": 889.7000122070312,
+        "currentPriceQuoteAt": "2026-12-03T11:15:38+09:00",
         "currentPriceSource": "yahoo_focus_detection_1m_close",
-        "currentPriceAgeSeconds": 765.277,
+        "currentPriceAgeSeconds": 771.341,
         "currentPriceSession": "morning",
         "currentPriceValid": false,
         "currentPriceInvalidReason": "current_price_stale"
@@ -2133,60 +2131,60 @@
       "currentPrice5mDiagnostic": {
         "valid": false,
         "reason": "watch_5m_before_watch",
-        "price": 7743.0,
-        "barStartAt": "2026-12-03T09:05:00+09:00",
-        "barCloseAt": "2026-12-03T09:10:00+09:00",
-        "ageSeconds": 1318.277,
+        "price": 890.4000244140625,
+        "barStartAt": "2026-12-03T11:00:00+09:00",
+        "barCloseAt": "2026-12-03T11:05:00+09:00",
+        "ageSeconds": 1409.341,
         "session": "morning",
         "bar": {
-          "t": 1796256300,
-          "o": 7750.0,
-          "h": 7752.0,
-          "l": 7696.0,
-          "c": 7743.0,
-          "v": 21200
+          "t": 1796263200,
+          "o": 894.4000244140625,
+          "h": 894.5999755859375,
+          "l": 890.4000244140625,
+          "c": 890.4000244140625,
+          "v": 8100
         }
       },
       "shortTradeCaution": "",
       "shortEntryCaution": "",
       "shortExitRuleText": "",
       "shortAvailabilityWarning": "",
-      "displayEntryText": "watch_selected_at_or_above_trigger",
+      "displayEntryText": "watch_5m_selection_completion_unproven",
       "displayRiskText": "押し目買い待ち",
-      "displayTargetText": "8163.6482351856375",
+      "displayTargetText": "922.2706015658094",
       "displayDirectionBadge": "🟢 買い",
-      "notificationDirectionText": "🟢 買いWatch：4704 トレンドマイクロ watch_selected_at_or_above_trigger",
+      "notificationDirectionText": "🟢 買いWatch：7984 コクヨ watch_5m_selection_completion_unproven",
       "viewerDirectionText": "方向：🟢 買い"
     },
     {
-      "code": "4684",
-      "name": "オービック",
+      "code": "2212",
+      "name": "山崎製パン",
       "theme": "",
       "tradeDirection": "LONG",
       "stateClassification": "watch",
-      "reason": "focus_capacity_full",
-      "score": 73.49,
+      "reason": "watch_5m_selection_completion_unproven",
+      "score": 73.76,
       "entry": null,
-      "sl": 6417.793636364736,
-      "tp": 6752.471068517193,
+      "sl": 4527.15001007276,
+      "tp": 4798.990184028107,
       "rr": 1.5,
       "shares": null,
       "currentPrice": null,
       "currentPriceValid": false,
       "currentPriceInvalidReason": "current_price_not_required_for_watch_selection",
-      "lastCompletedClose": 6508.0,
+      "lastCompletedClose": 4574.0,
       "activeFocusPosition": false,
       "entryPolicyVersion": "confirmed_1h_completed_5m_entry_v2_20260909",
       "setupDiagnosticLong": {
-        "impulseStrengthATR": 4.042320170538308,
-        "pullbackDepthATR": 0.32144881720282786,
+        "impulseStrengthATR": 2.5019239143978176,
+        "pullbackDepthATR": 0.8189203437697743,
         "setupType": "FRESH_TREND_PULLBACK",
         "favorable": true,
         "g4Passed": true,
         "g4Reason": null,
         "g5Passed": false,
         "g5Reason": "reservation_price_not_applicable",
-        "atrRatio": 0.006647594908877055,
+        "atrRatio": 0.009746020235085015,
         "lowVolatility": true,
         "stage2Reason": "candidate",
         "stage2Gate": null,
@@ -2195,7 +2193,7 @@
         "stage2RangePosition": null,
         "stage2RangeLower": false,
         "stage2SupportDistanceATR": null,
-        "stage2RoomATR": 4.610642773280873,
+        "stage2RoomATR": 3.6099802492856488,
         "stage2RoomBreak": true,
         "stage2BreakdownRetest": false,
         "selectionReason": "selected"
@@ -2212,9 +2210,9 @@
       },
       "directionLabel": "🟢 買い",
       "stateLabel": "買い / 条件待ち",
-      "finalActionLabel": "保有上限（新規Focus停止）",
+      "finalActionLabel": "ENTRY待ち",
       "finalAction": "WAIT",
-      "promotionHint": "新ルールの保有が上限に到達: 空くまで新規Focus停止",
+      "promotionHint": "完成5分足がENTRY帯で確定すればENTRY",
       "effectiveFrom": "2026-09-09T15:30:00+09:00",
       "watchSelectionPolicyVersion": "confirmed_1h_stop_limit_reservation_v1_20260818",
       "watchSelectionMethod": "confirmed_hourly_bars_daily_bars_existing_gates_score_capacity",
@@ -2222,16 +2220,16 @@
         "LONG": {
           "volumeInput": {
             "version": "continuation_volume_window_v1",
-            "barCount": 140,
+            "barCount": 142,
             "windowCount": 23,
-            "windowStartIndex": 117,
+            "windowStartIndex": 119,
             "insideCounts": {
-              "positive": 20,
-              "zero": 3
+              "zero": 3,
+              "positive": 20
             },
             "outsideCounts": {
               "zero": 16,
-              "positive": 101
+              "positive": 103
             },
             "invalidCount": 19,
             "samples": [
@@ -2273,8 +2271,8 @@
               }
             ],
             "samplesTruncated": true,
-            "sourceHash": "e4655029f416880132c7c7429a597feaedae5293c5326c301aa827cb62c2ca93",
-            "inputHash": "1be7e128fc8e4255ed6ea5ac30057aa3b356920b468363b884474dfb094256c2"
+            "sourceHash": "819a867c598557a5a1b797ee239b507718ef5a356b47b7083fbd2056b88db031",
+            "inputHash": "bc3bed3f3a558b0353ef1692410f2f1f251807d86a69d026c6905f5a62f97245"
           },
           "status": "REJECTED",
           "reason": "continuation_volume_zero"
@@ -2282,16 +2280,16 @@
         "SHORT": {
           "volumeInput": {
             "version": "continuation_volume_window_v1",
-            "barCount": 140,
+            "barCount": 142,
             "windowCount": 23,
-            "windowStartIndex": 117,
+            "windowStartIndex": 119,
             "insideCounts": {
-              "positive": 20,
-              "zero": 3
+              "zero": 3,
+              "positive": 20
             },
             "outsideCounts": {
               "zero": 16,
-              "positive": 101
+              "positive": 103
             },
             "invalidCount": 19,
             "samples": [
@@ -2333,51 +2331,51 @@
               }
             ],
             "samplesTruncated": true,
-            "sourceHash": "e4655029f416880132c7c7429a597feaedae5293c5326c301aa827cb62c2ca93",
-            "inputHash": "1be7e128fc8e4255ed6ea5ac30057aa3b356920b468363b884474dfb094256c2"
+            "sourceHash": "819a867c598557a5a1b797ee239b507718ef5a356b47b7083fbd2056b88db031",
+            "inputHash": "bc3bed3f3a558b0353ef1692410f2f1f251807d86a69d026c6905f5a62f97245"
           },
           "status": "REJECTED",
           "reason": "continuation_volume_zero"
         }
       },
-      "tp1": 6752.471068517193,
-      "tp2": 6819.4065549476845,
-      "tp3": 6953.277527808667,
-      "plannedEntryPrice": 6551.664609225719,
-      "stopTriggerPrice": 6519.0,
-      "entryLowerPrice": 6519.0,
-      "entryUpperPrice": 6551.664609225719,
-      "invalidationPrice": 6501.0,
+      "tp1": 4798.990184028107,
+      "tp2": 4853.358218819177,
+      "tp3": 4962.094288401316,
+      "plannedEntryPrice": 4635.886079654899,
+      "stopTriggerPrice": 4602.0,
+      "entryLowerPrice": 4602.0,
+      "entryUpperPrice": 4635.886079654899,
+      "invalidationPrice": 4567.0,
       "setupType": "FRESH_TREND_PULLBACK",
-      "setupId": "fresh_trend_pullback_v1_20260731:LONG:1796094000:1796187600:1796191200",
-      "signalATR": 43.55281230095887,
+      "setupId": "fresh_trend_pullback_v1_20260731:LONG:1796184000:1796256000:1796259600",
+      "signalATR": 45.181439539865586,
       "slBasis": "daily_atr_floor",
       "tpSource": "fresh_structure_or_r",
-      "extension5dPct": 1.5,
-      "peakExtensionATR": 2.2629069455919453,
+      "extension5dPct": 0.69,
+      "peakExtensionATR": 2.5493020228313052,
       "rangePosition": null,
       "rangeLower": false,
-      "impulseStrengthATR": 4.042320170538308,
-      "pullbackDepthATR": 0.32144881720282786,
-      "impulsePrice": 6515.0,
-      "impulseBasePrice": 6331.0,
-      "dailyATR": 167.33871607622808,
+      "impulseStrengthATR": 2.5019239143978176,
+      "pullbackDepthATR": 0.8189203437697743,
+      "impulsePrice": 4604.0,
+      "impulseBasePrice": 4489.0,
+      "dailyATR": 135.92008697767332,
       "entryMode": "FRESH_TREND_PULLBACK_LONG",
       "emaFastHeld": true,
       "emaMidHeld": true,
-      "watchId": "watch-2c6565368886a1473e59eee6",
-      "watchStartedAt": "2026-12-03T09:00:49+09:00",
+      "watchId": "watch-47c7e8a4d9ec0059ed14e45d",
+      "watchStartedAt": "2026-12-03T11:21:55+09:00",
       "watchValidUntil": "2026-12-03T11:30:00+09:00",
-      "watchSourceBarStartAt": "2026-12-02T15:00:00+09:00",
-      "watchSourceBarCloseAt": "2026-12-02T15:30:00+09:00",
-      "watchSourceBarAvailableAt": "2026-12-03T09:00:16+09:00",
-      "watchEntryLowerPrice": 6519.0,
-      "watchEntryUpperPrice": 6551.664609225719,
+      "watchSourceBarStartAt": "2026-12-03T10:00:00+09:00",
+      "watchSourceBarCloseAt": "2026-12-03T11:00:00+09:00",
+      "watchSourceBarAvailableAt": "2026-12-03T11:21:11+09:00",
+      "watchEntryLowerPrice": 4602.0,
+      "watchEntryUpperPrice": 4635.886079654899,
       "missingConditions": [
-        "focus_capacity_full"
+        "watch_5m_selection_completion_unproven"
       ],
       "entryRevalidated": false,
-      "entryRevalidationReason": "focus_capacity_full",
+      "entryRevalidationReason": "watch_5m_selection_completion_unproven",
       "watchSelectionRankPending": true,
       "rank": 2,
       "directionSymmetryPolicyVersion": "watch_direction_symmetry_v1_20261002",
@@ -2386,16 +2384,16 @@
         "blocked": false,
         "reason": "earnings_schedule_unconfirmed",
         "calendarStatus": "CACHED",
-        "evaluatedAt": "2026-12-03T09:31:58+09:00",
+        "evaluatedAt": "2026-12-03T11:28:29+09:00",
         "sourceUrl": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/index.html"
       },
       "selectionGuard": {
         "policyVersion": "focus_cap5_selection_guard_v1_20260930",
-        "trigger": 6519.0,
-        "hourlyClose": 6508.0,
-        "watchStart5mClose": 6508.0,
-        "watchStart5mCloseAt": "2026-12-02T15:25:00+09:00",
-        "watchStart5mFinal": true,
+        "trigger": 4602.0,
+        "hourlyClose": 4574.0,
+        "watchStart5mClose": null,
+        "watchStart5mCloseAt": null,
+        "watchStart5mFinal": false,
         "completionEvidenceVersion": "raw_5m_delay_v1",
         "blocked": false,
         "reasons": []
@@ -2403,74 +2401,71 @@
       "marketGateBlocked": false,
       "watchEntryPolicyVersion": "confirmed_1h_completed_5m_entry_v2_20260909",
       "currentPrice1mDiagnostic": {
-        "currentPrice": 6509.0,
-        "currentPriceQuoteAt": "2026-12-03T09:19:10+09:00",
+        "currentPrice": 4545.0,
+        "currentPriceQuoteAt": "2026-12-03T11:15:42+09:00",
         "currentPriceSource": "yahoo_focus_detection_1m_close",
-        "currentPriceAgeSeconds": 768.277,
+        "currentPriceAgeSeconds": 767.341,
         "currentPriceSession": "morning",
         "currentPriceValid": false,
         "currentPriceInvalidReason": "current_price_stale"
       },
       "currentPrice5mDiagnostic": {
-        "valid": true,
-        "reason": null,
-        "price": 6531.0,
-        "barStartAt": "2026-12-03T09:05:00+09:00",
-        "barCloseAt": "2026-12-03T09:10:00+09:00",
-        "ageSeconds": 1318.277,
+        "valid": false,
+        "reason": "watch_5m_before_watch",
+        "price": 4564.0,
+        "barStartAt": "2026-12-03T11:00:00+09:00",
+        "barCloseAt": "2026-12-03T11:05:00+09:00",
+        "ageSeconds": 1409.341,
         "session": "morning",
         "bar": {
-          "t": 1796256300,
-          "o": 6550.0,
-          "h": 6550.0,
-          "l": 6487.0,
-          "c": 6531.0,
-          "v": 32300
-        },
-        "receivedAt": "2026-12-03T09:31:57.806056+09:00",
-        "providerMarketTime": "2026-12-03T09:19:10+09:00",
-        "decisionObservedAt": "2026-12-03T09:31:58.276628+09:00"
+          "t": 1796263200,
+          "o": 4576.0,
+          "h": 4577.0,
+          "l": 4562.0,
+          "c": 4564.0,
+          "v": 5400
+        }
       },
       "shortTradeCaution": "",
       "shortEntryCaution": "",
       "shortExitRuleText": "",
       "shortAvailabilityWarning": "",
-      "displayEntryText": "focus_capacity_full",
+      "displayEntryText": "watch_5m_selection_completion_unproven",
       "displayRiskText": "押し目買い待ち",
-      "displayTargetText": "6752.471068517193",
+      "displayTargetText": "4798.990184028107",
       "displayDirectionBadge": "🟢 買い",
-      "notificationDirectionText": "🟢 買いWatch：4684 オービック focus_capacity_full",
+      "notificationDirectionText": "🟢 買いWatch：2212 山崎製パン watch_5m_selection_completion_unproven",
       "viewerDirectionText": "方向：🟢 買い"
     },
     {
-      "code": "9009",
-      "name": "京成電鉄",
+      "code": "4689",
+      "name": "LINEヤフー",
       "theme": "",
       "tradeDirection": "LONG",
       "stateClassification": "watch",
-      "reason": "focus_capacity_full",
-      "score": 71.36,
+      "reason": "watch_5m_selection_completion_unproven",
+      "score": 73.28,
       "entry": null,
-      "sl": 1607.226914176117,
-      "tp": 1687.5063322883743,
-      "rr": 1.5000000000000036,
+      "sl": 515.7972627932875,
+      "tp": 546.6032127366282,
+      "rr": 1.5000000000000047,
       "shares": null,
       "currentPrice": null,
       "currentPriceValid": false,
       "currentPriceInvalidReason": "current_price_not_required_for_watch_selection",
-      "lastCompletedClose": 1622.0,
+      "lastCompletedClose": 522.9000244140625,
       "activeFocusPosition": false,
       "entryPolicyVersion": "confirmed_1h_completed_5m_entry_v2_20260909",
       "setupDiagnosticLong": {
-        "impulseStrengthATR": 5.405706221009214,
-        "pullbackDepthATR": 0.5881711762130704,
+        "impulseStrengthATR": 3.910563378057895,
+        "pullbackDepthATR": 1.3614861656341442,
         "setupType": "FRESH_TREND_PULLBACK",
         "favorable": true,
         "g4Passed": true,
         "g4Reason": null,
         "g5Passed": false,
         "g5Reason": "reservation_price_not_applicable",
-        "atrRatio": 0.008815490899964298,
+        "atrRatio": 0.007371134182841544,
         "lowVolatility": true,
         "stage2Reason": "candidate",
         "stage2Gate": null,
@@ -2479,7 +2474,7 @@
         "stage2RangePosition": null,
         "stage2RangeLower": false,
         "stage2SupportDistanceATR": null,
-        "stage2RoomATR": 3.333038101890872,
+        "stage2RoomATR": 4.748093011276745,
         "stage2RoomBreak": true,
         "stage2BreakdownRetest": false,
         "selectionReason": "selected"
@@ -2496,9 +2491,9 @@
       },
       "directionLabel": "🟢 買い",
       "stateLabel": "買い / 条件待ち",
-      "finalActionLabel": "保有上限（新規Focus停止）",
+      "finalActionLabel": "ENTRY待ち",
       "finalAction": "WAIT",
-      "promotionHint": "新ルールの保有が上限に到達: 空くまで新規Focus停止",
+      "promotionHint": "完成5分足がENTRY帯で確定すればENTRY",
       "effectiveFrom": "2026-09-09T15:30:00+09:00",
       "watchSelectionPolicyVersion": "confirmed_1h_stop_limit_reservation_v1_20260818",
       "watchSelectionMethod": "confirmed_hourly_bars_daily_bars_existing_gates_score_capacity",
@@ -2506,16 +2501,16 @@
         "LONG": {
           "volumeInput": {
             "version": "continuation_volume_window_v1",
-            "barCount": 140,
+            "barCount": 142,
             "windowCount": 23,
-            "windowStartIndex": 117,
+            "windowStartIndex": 119,
             "insideCounts": {
-              "positive": 20,
-              "zero": 3
+              "zero": 3,
+              "positive": 20
             },
             "outsideCounts": {
               "zero": 16,
-              "positive": 101
+              "positive": 103
             },
             "invalidCount": 19,
             "samples": [
@@ -2557,8 +2552,8 @@
               }
             ],
             "samplesTruncated": true,
-            "sourceHash": "9ba9c0e5b5362e30c0c1eac99aab34250473360ae476a3c1abe648b3f619efae",
-            "inputHash": "fea2f04e7feecbc2061da7234e2691ef4732f7b1e90ea4b7aeccc7f9fc53e965"
+            "sourceHash": "7b899d9478abfc37373df76729ca9195ed13eebce06d692f29b23de51f11a4a4",
+            "inputHash": "dfea618d3bf01172b6f969ceca90b0f30926ef95423696e14c870c77ec269855"
           },
           "status": "REJECTED",
           "reason": "continuation_volume_zero"
@@ -2566,16 +2561,16 @@
         "SHORT": {
           "volumeInput": {
             "version": "continuation_volume_window_v1",
-            "barCount": 140,
+            "barCount": 142,
             "windowCount": 23,
-            "windowStartIndex": 117,
+            "windowStartIndex": 119,
             "insideCounts": {
-              "positive": 20,
-              "zero": 3
+              "zero": 3,
+              "positive": 20
             },
             "outsideCounts": {
               "zero": 16,
-              "positive": 101
+              "positive": 103
             },
             "invalidCount": 19,
             "samples": [
@@ -2617,51 +2612,51 @@
               }
             ],
             "samplesTruncated": true,
-            "sourceHash": "9ba9c0e5b5362e30c0c1eac99aab34250473360ae476a3c1abe648b3f619efae",
-            "inputHash": "fea2f04e7feecbc2061da7234e2691ef4732f7b1e90ea4b7aeccc7f9fc53e965"
+            "sourceHash": "7b899d9478abfc37373df76729ca9195ed13eebce06d692f29b23de51f11a4a4",
+            "inputHash": "dfea618d3bf01172b6f969ceca90b0f30926ef95423696e14c870c77ec269855"
           },
           "status": "REJECTED",
           "reason": "continuation_volume_zero"
         }
       },
-      "tp1": 1687.5063322883743,
-      "tp2": 1724.8386814210198,
-      "tp3": 1777.6776814210198,
-      "plannedEntryPrice": 1639.3386814210198,
-      "stopTriggerPrice": 1628.5,
-      "entryLowerPrice": 1628.5,
-      "entryUpperPrice": 1639.3386814210198,
-      "invalidationPrice": 1619.0,
+      "tp1": 546.6032127366282,
+      "tp2": 552.7644027252962,
+      "tp3": 565.0867827026325,
+      "plannedEntryPrice": 528.1196427706237,
+      "stopTriggerPrice": 525.2000122070312,
+      "entryLowerPrice": 525.2000122070312,
+      "entryUpperPrice": 528.1196427706237,
+      "invalidationPrice": 522.5999755859375,
       "setupType": "FRESH_TREND_PULLBACK",
-      "setupId": "fresh_trend_pullback_v1_20260731:LONG:1795564800:1796184000:1796187600",
-      "signalATR": 14.451575228026472,
+      "setupId": "fresh_trend_pullback_v1_20260731:LONG:1796104800:1796191200:1796259600",
+      "signalATR": 3.8928407514566095,
       "slBasis": "daily_atr_floor",
       "tpSource": "fresh_structure_or_r",
-      "extension5dPct": 2.67,
-      "peakExtensionATR": 2.0281014034959695,
+      "extension5dPct": -0.65,
+      "peakExtensionATR": 2.339916664073096,
       "rangePosition": null,
       "rangeLower": false,
-      "impulseStrengthATR": 5.405706221009214,
-      "pullbackDepthATR": 0.5881711762130704,
-      "impulsePrice": 1627.5,
-      "impulseBasePrice": 1542.0,
-      "dailyATR": 40.13970905612856,
+      "impulseStrengthATR": 3.910563378057895,
+      "pullbackDepthATR": 1.3614861656341442,
+      "impulsePrice": 527.9000244140625,
+      "impulseBasePrice": 512.2000122070312,
+      "dailyATR": 15.402974971670348,
       "entryMode": "FRESH_TREND_PULLBACK_LONG",
       "emaFastHeld": true,
       "emaMidHeld": true,
-      "watchId": "watch-93786aa614393ddd4d05e2c6",
-      "watchStartedAt": "2026-12-03T09:00:49+09:00",
+      "watchId": "watch-22baa4013b5d39ea85a4fc52",
+      "watchStartedAt": "2026-12-03T11:21:55+09:00",
       "watchValidUntil": "2026-12-03T11:30:00+09:00",
-      "watchSourceBarStartAt": "2026-12-02T15:00:00+09:00",
-      "watchSourceBarCloseAt": "2026-12-02T15:30:00+09:00",
-      "watchSourceBarAvailableAt": "2026-12-03T09:00:41+09:00",
-      "watchEntryLowerPrice": 1628.5,
-      "watchEntryUpperPrice": 1639.3386814210198,
+      "watchSourceBarStartAt": "2026-12-03T10:00:00+09:00",
+      "watchSourceBarCloseAt": "2026-12-03T11:00:00+09:00",
+      "watchSourceBarAvailableAt": "2026-12-03T11:21:22+09:00",
+      "watchEntryLowerPrice": 525.2000122070312,
+      "watchEntryUpperPrice": 528.1196427706237,
       "missingConditions": [
-        "focus_capacity_full"
+        "watch_5m_selection_completion_unproven"
       ],
       "entryRevalidated": false,
-      "entryRevalidationReason": "focus_capacity_full",
+      "entryRevalidationReason": "watch_5m_selection_completion_unproven",
       "watchSelectionRankPending": true,
       "rank": 3,
       "directionSymmetryPolicyVersion": "watch_direction_symmetry_v1_20261002",
@@ -2670,16 +2665,16 @@
         "blocked": false,
         "reason": "earnings_schedule_unconfirmed",
         "calendarStatus": "CACHED",
-        "evaluatedAt": "2026-12-03T09:31:58+09:00",
+        "evaluatedAt": "2026-12-03T11:28:29+09:00",
         "sourceUrl": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/index.html"
       },
       "selectionGuard": {
         "policyVersion": "focus_cap5_selection_guard_v1_20260930",
-        "trigger": 1628.5,
-        "hourlyClose": 1622.0,
-        "watchStart5mClose": 1622.0,
-        "watchStart5mCloseAt": "2026-12-02T15:25:00+09:00",
-        "watchStart5mFinal": true,
+        "trigger": 525.2000122070312,
+        "hourlyClose": 522.9000244140625,
+        "watchStart5mClose": null,
+        "watchStart5mCloseAt": null,
+        "watchStart5mFinal": false,
         "completionEvidenceVersion": "raw_5m_delay_v1",
         "blocked": false,
         "reasons": []
@@ -2687,43 +2682,40 @@
       "marketGateBlocked": false,
       "watchEntryPolicyVersion": "confirmed_1h_completed_5m_entry_v2_20260909",
       "currentPrice1mDiagnostic": {
-        "currentPrice": 1633.5,
-        "currentPriceQuoteAt": "2026-12-03T09:19:10+09:00",
+        "currentPrice": 522.2999877929688,
+        "currentPriceQuoteAt": "2026-12-03T11:15:38+09:00",
         "currentPriceSource": "yahoo_focus_detection_1m_close",
-        "currentPriceAgeSeconds": 768.277,
+        "currentPriceAgeSeconds": 771.341,
         "currentPriceSession": "morning",
         "currentPriceValid": false,
         "currentPriceInvalidReason": "current_price_stale"
       },
       "currentPrice5mDiagnostic": {
-        "valid": true,
-        "reason": null,
-        "price": 1632.0,
-        "barStartAt": "2026-12-03T09:05:00+09:00",
-        "barCloseAt": "2026-12-03T09:10:00+09:00",
-        "ageSeconds": 1318.277,
+        "valid": false,
+        "reason": "watch_5m_before_watch",
+        "price": 521.9000244140625,
+        "barStartAt": "2026-12-03T11:00:00+09:00",
+        "barCloseAt": "2026-12-03T11:05:00+09:00",
+        "ageSeconds": 1409.341,
         "session": "morning",
         "bar": {
-          "t": 1796256300,
-          "o": 1634.5,
-          "h": 1635.5,
-          "l": 1627.0,
-          "c": 1632.0,
-          "v": 118200
-        },
-        "receivedAt": "2026-12-03T09:31:58.233346+09:00",
-        "providerMarketTime": "2026-12-03T09:19:10+09:00",
-        "decisionObservedAt": "2026-12-03T09:31:58.276628+09:00"
+          "t": 1796263200,
+          "o": 523.0,
+          "h": 523.0999755859375,
+          "l": 521.7000122070312,
+          "c": 521.9000244140625,
+          "v": 87200
+        }
       },
       "shortTradeCaution": "",
       "shortEntryCaution": "",
       "shortExitRuleText": "",
       "shortAvailabilityWarning": "",
-      "displayEntryText": "focus_capacity_full",
+      "displayEntryText": "watch_5m_selection_completion_unproven",
       "displayRiskText": "押し目買い待ち",
-      "displayTargetText": "1687.5063322883743",
+      "displayTargetText": "546.6032127366282",
       "displayDirectionBadge": "🟢 買い",
-      "notificationDirectionText": "🟢 買いWatch：9009 京成電鉄 focus_capacity_full",
+      "notificationDirectionText": "🟢 買いWatch：4689 LINEヤフー watch_5m_selection_completion_unproven",
       "viewerDirectionText": "方向：🟢 買い"
     },
     {
@@ -2732,29 +2724,29 @@
       "theme": "",
       "tradeDirection": "LONG",
       "stateClassification": "watch",
-      "reason": "watch_5m_trigger_not_reached",
-      "score": 69.78,
+      "reason": "watch_5m_selection_completion_unproven",
+      "score": 71.83,
       "entry": null,
-      "sl": 1187.7978295184469,
-      "tp": 1258.2695460857317,
-      "rr": 1.499999999999996,
+      "sl": 1199.151982906586,
+      "tp": 1269.7665566167277,
+      "rr": 1.5,
       "shares": null,
       "currentPrice": null,
       "currentPriceValid": false,
       "currentPriceInvalidReason": "current_price_not_required_for_watch_selection",
-      "lastCompletedClose": 1206.0,
+      "lastCompletedClose": 1214.0,
       "activeFocusPosition": false,
       "entryPolicyVersion": "confirmed_1h_completed_5m_entry_v2_20260909",
       "setupDiagnosticLong": {
-        "impulseStrengthATR": 2.711827497901263,
-        "pullbackDepthATR": 0.9255233126883012,
+        "impulseStrengthATR": 4.396871525841154,
+        "pullbackDepthATR": 1.3179571858746342,
         "setupType": "FRESH_TREND_PULLBACK",
         "favorable": true,
         "g4Passed": true,
         "g4Reason": null,
         "g5Passed": false,
         "g5Reason": "reservation_price_not_applicable",
-        "atrRatio": 0.007660738615762336,
+        "atrRatio": 0.0080363104403603,
         "lowVolatility": true,
         "stage2Reason": "candidate",
         "stage2Gate": null,
@@ -2763,7 +2755,7 @@
         "stage2RangePosition": null,
         "stage2RangeLower": false,
         "stage2SupportDistanceATR": null,
-        "stage2RoomATR": 4.539068084217589,
+        "stage2RoomATR": 4.295399300711782,
         "stage2RoomBreak": true,
         "stage2BreakdownRetest": false,
         "selectionReason": "selected"
@@ -2790,16 +2782,16 @@
         "LONG": {
           "volumeInput": {
             "version": "continuation_volume_window_v1",
-            "barCount": 140,
+            "barCount": 142,
             "windowCount": 23,
-            "windowStartIndex": 117,
+            "windowStartIndex": 119,
             "insideCounts": {
-              "positive": 20,
-              "zero": 3
+              "zero": 3,
+              "positive": 20
             },
             "outsideCounts": {
               "zero": 16,
-              "positive": 101
+              "positive": 103
             },
             "invalidCount": 19,
             "samples": [
@@ -2841,8 +2833,8 @@
               }
             ],
             "samplesTruncated": true,
-            "sourceHash": "f11d8a3b6dfa3fd014dc8e096af60165b6847b90b8edd682635026ce724811ef",
-            "inputHash": "e513e8d15a24a680e85e840cf636aa57ae6efc0fcb1acc2243d2114922e7c79a"
+            "sourceHash": "2c69e0d2d2a1faf147370693dc8b4b8ee8c61742d4a34b35c049560c63711122",
+            "inputHash": "51713ca65f1b9fdea4c0ee8388edb61647a89b0b5e9257b1c1df7807786a1030"
           },
           "status": "REJECTED",
           "reason": "continuation_volume_zero"
@@ -2850,16 +2842,16 @@
         "SHORT": {
           "volumeInput": {
             "version": "continuation_volume_window_v1",
-            "barCount": 140,
+            "barCount": 142,
             "windowCount": 23,
-            "windowStartIndex": 117,
+            "windowStartIndex": 119,
             "insideCounts": {
-              "positive": 20,
-              "zero": 3
+              "zero": 3,
+              "positive": 20
             },
             "outsideCounts": {
               "zero": 16,
-              "positive": 101
+              "positive": 103
             },
             "invalidCount": 19,
             "samples": [
@@ -2901,51 +2893,51 @@
               }
             ],
             "samplesTruncated": true,
-            "sourceHash": "f11d8a3b6dfa3fd014dc8e096af60165b6847b90b8edd682635026ce724811ef",
-            "inputHash": "e513e8d15a24a680e85e840cf636aa57ae6efc0fcb1acc2243d2114922e7c79a"
+            "sourceHash": "2c69e0d2d2a1faf147370693dc8b4b8ee8c61742d4a34b35c049560c63711122",
+            "inputHash": "51713ca65f1b9fdea4c0ee8388edb61647a89b0b5e9257b1c1df7807786a1030"
           },
           "status": "REJECTED",
           "reason": "continuation_volume_zero"
         }
       },
-      "tp1": 1258.2695460857317,
-      "tp2": 1272.3638893991888,
-      "tp3": 1300.5525760261028,
-      "plannedEntryPrice": 1215.9865161453608,
-      "stopTriggerPrice": 1209.0,
-      "entryLowerPrice": 1209.0,
-      "entryUpperPrice": 1215.9865161453608,
-      "invalidationPrice": 1200.0,
+      "tp1": 1269.7665566167277,
+      "tp2": 1283.889471358756,
+      "tp3": 1312.1353008428127,
+      "plannedEntryPrice": 1227.3978123906427,
+      "stopTriggerPrice": 1220.0,
+      "entryLowerPrice": 1220.0,
+      "entryUpperPrice": 1227.3978123906427,
+      "invalidationPrice": 1212.0,
       "setupType": "FRESH_TREND_PULLBACK",
-      "setupId": "fresh_trend_pullback_v1_20260731:LONG:1796097600:1796180400:1796184000",
-      "signalATR": 9.315354860481078,
+      "setupId": "fresh_trend_pullback_v1_20260731:LONG:1796097600:1796256000:1796259600",
+      "signalATR": 9.863749854190315,
       "slBasis": "daily_atr_floor",
       "tpSource": "fresh_structure_or_r",
       "extension5dPct": 2.28,
-      "peakExtensionATR": 2.0752780466254794,
+      "peakExtensionATR": 3.1003442335052838,
       "rangePosition": null,
       "rangeLower": false,
-      "impulseStrengthATR": 2.711827497901263,
-      "pullbackDepthATR": 0.9255233126883012,
-      "impulsePrice": 1209.0,
+      "impulseStrengthATR": 4.396871525841154,
+      "pullbackDepthATR": 1.3179571858746342,
+      "impulsePrice": 1225.0,
       "impulseBasePrice": 1181.0,
-      "dailyATR": 35.23585828364242,
+      "dailyATR": 35.30728685507099,
       "entryMode": "FRESH_TREND_PULLBACK_LONG",
       "emaFastHeld": true,
       "emaMidHeld": true,
-      "watchId": "watch-6b0c2b0d1a6134d6ecdf053f",
-      "watchStartedAt": "2026-12-03T09:00:49+09:00",
+      "watchId": "watch-0180646c9fc1ebacbc943a10",
+      "watchStartedAt": "2026-12-03T11:21:55+09:00",
       "watchValidUntil": "2026-12-03T11:30:00+09:00",
-      "watchSourceBarStartAt": "2026-12-02T15:00:00+09:00",
-      "watchSourceBarCloseAt": "2026-12-02T15:30:00+09:00",
-      "watchSourceBarAvailableAt": "2026-12-03T09:00:12+09:00",
-      "watchEntryLowerPrice": 1209.0,
-      "watchEntryUpperPrice": 1215.9865161453608,
+      "watchSourceBarStartAt": "2026-12-03T10:00:00+09:00",
+      "watchSourceBarCloseAt": "2026-12-03T11:00:00+09:00",
+      "watchSourceBarAvailableAt": "2026-12-03T11:21:19+09:00",
+      "watchEntryLowerPrice": 1220.0,
+      "watchEntryUpperPrice": 1227.3978123906427,
       "missingConditions": [
-        "watch_5m_trigger_not_reached"
+        "watch_5m_selection_completion_unproven"
       ],
       "entryRevalidated": false,
-      "entryRevalidationReason": "watch_5m_trigger_not_reached",
+      "entryRevalidationReason": "watch_5m_selection_completion_unproven",
       "watchSelectionRankPending": true,
       "rank": 4,
       "directionSymmetryPolicyVersion": "watch_direction_symmetry_v1_20261002",
@@ -2954,16 +2946,16 @@
         "blocked": false,
         "reason": "earnings_schedule_unconfirmed",
         "calendarStatus": "CACHED",
-        "evaluatedAt": "2026-12-03T09:31:58+09:00",
+        "evaluatedAt": "2026-12-03T11:28:29+09:00",
         "sourceUrl": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/index.html"
       },
       "selectionGuard": {
         "policyVersion": "focus_cap5_selection_guard_v1_20260930",
-        "trigger": 1209.0,
-        "hourlyClose": 1206.0,
-        "watchStart5mClose": 1206.0,
-        "watchStart5mCloseAt": "2026-12-02T15:25:00+09:00",
-        "watchStart5mFinal": true,
+        "trigger": 1220.0,
+        "hourlyClose": 1214.0,
+        "watchStart5mClose": null,
+        "watchStart5mCloseAt": null,
+        "watchStart5mFinal": false,
         "completionEvidenceVersion": "raw_5m_delay_v1",
         "blocked": false,
         "reasons": []
@@ -2972,610 +2964,39 @@
       "watchEntryPolicyVersion": "confirmed_1h_completed_5m_entry_v2_20260909",
       "currentPrice1mDiagnostic": {
         "currentPrice": 1214.0,
-        "currentPriceQuoteAt": "2026-12-03T09:19:01+09:00",
+        "currentPriceQuoteAt": "2026-12-03T11:15:36+09:00",
         "currentPriceSource": "yahoo_focus_detection_1m_close",
-        "currentPriceAgeSeconds": 777.277,
+        "currentPriceAgeSeconds": 773.341,
         "currentPriceSession": "morning",
         "currentPriceValid": false,
         "currentPriceInvalidReason": "current_price_stale"
       },
       "currentPrice5mDiagnostic": {
-        "valid": true,
-        "reason": null,
-        "price": 1219.0,
-        "barStartAt": "2026-12-03T09:05:00+09:00",
-        "barCloseAt": "2026-12-03T09:10:00+09:00",
-        "ageSeconds": 1318.277,
+        "valid": false,
+        "reason": "watch_5m_before_watch",
+        "price": 1212.0,
+        "barStartAt": "2026-12-03T11:00:00+09:00",
+        "barCloseAt": "2026-12-03T11:05:00+09:00",
+        "ageSeconds": 1409.341,
         "session": "morning",
         "bar": {
-          "t": 1796256300,
-          "o": 1225.0,
-          "h": 1225.0,
-          "l": 1218.0,
-          "c": 1219.0,
-          "v": 45500
-        },
-        "receivedAt": "2026-12-03T09:31:57.806056+09:00",
-        "providerMarketTime": "2026-12-03T09:19:01+09:00",
-        "decisionObservedAt": "2026-12-03T09:31:58.276628+09:00"
-      },
-      "shortTradeCaution": "",
-      "shortEntryCaution": "",
-      "shortExitRuleText": "",
-      "shortAvailabilityWarning": "",
-      "displayEntryText": "watch_5m_trigger_not_reached",
-      "displayRiskText": "押し目買い待ち",
-      "displayTargetText": "1258.2695460857317",
-      "displayDirectionBadge": "🟢 買い",
-      "notificationDirectionText": "🟢 買いWatch：4373 シンプレクス・ホールディングス watch_5m_trigger_not_reached",
-      "viewerDirectionText": "方向：🟢 買い"
-    },
-    {
-      "code": "6367",
-      "name": "ダイキン工業",
-      "theme": "",
-      "tradeDirection": "LONG",
-      "stateClassification": "watch",
-      "reason": "focus_capacity_full",
-      "score": 68.45,
-      "entry": null,
-      "sl": 23842.30619800596,
-      "tp": 24851.83962233446,
-      "rr": 1.4999999999999956,
-      "shares": null,
-      "currentPrice": null,
-      "currentPriceValid": false,
-      "currentPriceInvalidReason": "current_price_not_required_for_watch_selection",
-      "lastCompletedClose": 24095.0,
-      "activeFocusPosition": false,
-      "entryPolicyVersion": "confirmed_1h_completed_5m_entry_v2_20260909",
-      "setupDiagnosticLong": {
-        "impulseStrengthATR": 4.043833802482988,
-        "pullbackDepthATR": 0.7761909243910715,
-        "setupType": "FRESH_TREND_PULLBACK",
-        "favorable": true,
-        "g4Passed": true,
-        "g4Reason": null,
-        "g5Passed": false,
-        "g5Reason": "reservation_price_not_applicable",
-        "atrRatio": 0.006110644766718165,
-        "lowVolatility": true,
-        "stage2Reason": "candidate",
-        "stage2Gate": null,
-        "stage2Terminal": "candidate",
-        "stage2EntryMode": "FRESH_TREND_PULLBACK_LONG",
-        "stage2RangePosition": null,
-        "stage2RangeLower": false,
-        "stage2SupportDistanceATR": null,
-        "stage2RoomATR": 4.0882992095646316,
-        "stage2RoomBreak": true,
-        "stage2BreakdownRetest": false,
-        "selectionReason": "selected"
-      },
-      "setupDiagnosticShort": {
-        "impulseStrengthATR": null,
-        "pullbackDepthATR": null,
-        "setupType": "RANGE_WATCH",
-        "favorable": false,
-        "g4Passed": null,
-        "g4Reason": null,
-        "g5Passed": null,
-        "g5Reason": null
-      },
-      "directionLabel": "🟢 買い",
-      "stateLabel": "買い / 条件待ち",
-      "finalActionLabel": "保有上限（新規Focus停止）",
-      "finalAction": "WAIT",
-      "promotionHint": "新ルールの保有が上限に到達: 空くまで新規Focus停止",
-      "effectiveFrom": "2026-09-09T15:30:00+09:00",
-      "watchSelectionPolicyVersion": "confirmed_1h_stop_limit_reservation_v1_20260818",
-      "watchSelectionMethod": "confirmed_hourly_bars_daily_bars_existing_gates_score_capacity",
-      "continuationDiagnostic": {
-        "LONG": {
-          "volumeInput": {
-            "version": "continuation_volume_window_v1",
-            "barCount": 140,
-            "windowCount": 23,
-            "windowStartIndex": 117,
-            "insideCounts": {
-              "positive": 20,
-              "zero": 3
-            },
-            "outsideCounts": {
-              "zero": 16,
-              "positive": 101
-            },
-            "invalidCount": 19,
-            "samples": [
-              {
-                "index": 119,
-                "timestamp": 1795996800.0,
-                "state": "zero",
-                "inVolumeWindow": true
-              },
-              {
-                "index": 126,
-                "timestamp": 1796083200.0,
-                "state": "zero",
-                "inVolumeWindow": true
-              },
-              {
-                "index": 133,
-                "timestamp": 1796169600.0,
-                "state": "zero",
-                "inVolumeWindow": true
-              },
-              {
-                "index": 0,
-                "timestamp": 1793750400.0,
-                "state": "zero",
-                "inVolumeWindow": false
-              },
-              {
-                "index": 14,
-                "timestamp": 1793923200.0,
-                "state": "zero",
-                "inVolumeWindow": false
-              },
-              {
-                "index": 21,
-                "timestamp": 1794182400.0,
-                "state": "zero",
-                "inVolumeWindow": false
-              }
-            ],
-            "samplesTruncated": true,
-            "sourceHash": "71e9fa4fd2d4a0aefc4b925db0ad24e0fef4467732b74ade4057d489dd8e2c92",
-            "inputHash": "749a09c14b29efd5b5e126dcfa32c00aa3ccd77113bd08f8f0c1b39f7d638371"
-          },
-          "status": "REJECTED",
-          "reason": "continuation_volume_zero"
-        },
-        "SHORT": {
-          "volumeInput": {
-            "version": "continuation_volume_window_v1",
-            "barCount": 140,
-            "windowCount": 23,
-            "windowStartIndex": 117,
-            "insideCounts": {
-              "positive": 20,
-              "zero": 3
-            },
-            "outsideCounts": {
-              "zero": 16,
-              "positive": 101
-            },
-            "invalidCount": 19,
-            "samples": [
-              {
-                "index": 119,
-                "timestamp": 1795996800.0,
-                "state": "zero",
-                "inVolumeWindow": true
-              },
-              {
-                "index": 126,
-                "timestamp": 1796083200.0,
-                "state": "zero",
-                "inVolumeWindow": true
-              },
-              {
-                "index": 133,
-                "timestamp": 1796169600.0,
-                "state": "zero",
-                "inVolumeWindow": true
-              },
-              {
-                "index": 0,
-                "timestamp": 1793750400.0,
-                "state": "zero",
-                "inVolumeWindow": false
-              },
-              {
-                "index": 14,
-                "timestamp": 1793923200.0,
-                "state": "zero",
-                "inVolumeWindow": false
-              },
-              {
-                "index": 21,
-                "timestamp": 1794182400.0,
-                "state": "zero",
-                "inVolumeWindow": false
-              }
-            ],
-            "samplesTruncated": true,
-            "sourceHash": "71e9fa4fd2d4a0aefc4b925db0ad24e0fef4467732b74ade4057d489dd8e2c92",
-            "inputHash": "749a09c14b29efd5b5e126dcfa32c00aa3ccd77113bd08f8f0c1b39f7d638371"
-          },
-          "status": "REJECTED",
-          "reason": "continuation_volume_zero"
+          "t": 1796263200,
+          "o": 1213.0,
+          "h": 1214.0,
+          "l": 1212.0,
+          "c": 1212.0,
+          "v": 2500
         }
       },
-      "tp1": 24851.83962233446,
-      "tp2": 25053.746307200163,
-      "tp3": 25457.559676931563,
-      "plannedEntryPrice": 24246.11956773736,
-      "stopTriggerPrice": 24135.0,
-      "entryLowerPrice": 24135.0,
-      "entryUpperPrice": 24246.11956773736,
-      "invalidationPrice": 24070.0,
-      "setupType": "FRESH_TREND_PULLBACK",
-      "setupId": "fresh_trend_pullback_v1_20260731:LONG:1796101200:1796187600:1796191200",
-      "signalATR": 148.1594236498172,
-      "slBasis": "daily_atr_floor",
-      "tpSource": "fresh_structure_or_r",
-      "extension5dPct": 1.38,
-      "peakExtensionATR": 2.2958712419019136,
-      "rangePosition": null,
-      "rangeLower": false,
-      "impulseStrengthATR": 4.043833802482988,
-      "pullbackDepthATR": 0.7761909243910715,
-      "impulsePrice": 24185.0,
-      "impulseBasePrice": 23560.0,
-      "dailyATR": 504.766712164249,
-      "entryMode": "FRESH_TREND_PULLBACK_LONG",
-      "emaFastHeld": true,
-      "emaMidHeld": true,
-      "watchId": "watch-6fd9e6fd6006c3fd6d1aa1b1",
-      "watchStartedAt": "2026-12-03T09:00:49+09:00",
-      "watchValidUntil": "2026-12-03T11:30:00+09:00",
-      "watchSourceBarStartAt": "2026-12-02T15:00:00+09:00",
-      "watchSourceBarCloseAt": "2026-12-02T15:30:00+09:00",
-      "watchSourceBarAvailableAt": "2026-12-03T09:00:24+09:00",
-      "watchEntryLowerPrice": 24135.0,
-      "watchEntryUpperPrice": 24246.11956773736,
-      "missingConditions": [
-        "focus_capacity_full"
-      ],
-      "entryRevalidated": false,
-      "entryRevalidationReason": "focus_capacity_full",
-      "watchSelectionRankPending": true,
-      "rank": 5,
-      "directionSymmetryPolicyVersion": "watch_direction_symmetry_v1_20261002",
-      "earningsEntryGuard": {
-        "policyVersion": "jpx_earnings_previous_business_day_v1_20261115",
-        "blocked": false,
-        "reason": "earnings_schedule_unconfirmed",
-        "calendarStatus": "CACHED",
-        "evaluatedAt": "2026-12-03T09:31:58+09:00",
-        "sourceUrl": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/index.html"
-      },
-      "selectionGuard": {
-        "policyVersion": "focus_cap5_selection_guard_v1_20260930",
-        "trigger": 24135.0,
-        "hourlyClose": 24095.0,
-        "watchStart5mClose": 24095.0,
-        "watchStart5mCloseAt": "2026-12-02T15:25:00+09:00",
-        "watchStart5mFinal": true,
-        "completionEvidenceVersion": "raw_5m_delay_v1",
-        "blocked": false,
-        "reasons": []
-      },
-      "marketGateBlocked": false,
-      "watchEntryPolicyVersion": "confirmed_1h_completed_5m_entry_v2_20260909",
-      "currentPrice1mDiagnostic": {
-        "currentPrice": 24165.0,
-        "currentPriceQuoteAt": "2026-12-03T09:19:05+09:00",
-        "currentPriceSource": "yahoo_focus_detection_1m_close",
-        "currentPriceAgeSeconds": 773.277,
-        "currentPriceSession": "morning",
-        "currentPriceValid": false,
-        "currentPriceInvalidReason": "current_price_stale"
-      },
-      "currentPrice5mDiagnostic": {
-        "valid": true,
-        "reason": null,
-        "price": 24135.0,
-        "barStartAt": "2026-12-03T09:05:00+09:00",
-        "barCloseAt": "2026-12-03T09:10:00+09:00",
-        "ageSeconds": 1318.277,
-        "session": "morning",
-        "bar": {
-          "t": 1796256300,
-          "o": 24205.0,
-          "h": 24230.0,
-          "l": 24110.0,
-          "c": 24135.0,
-          "v": 84200
-        },
-        "receivedAt": "2026-12-03T09:31:57.771067+09:00",
-        "providerMarketTime": "2026-12-03T09:19:05+09:00",
-        "decisionObservedAt": "2026-12-03T09:31:58.276628+09:00"
-      },
       "shortTradeCaution": "",
       "shortEntryCaution": "",
       "shortExitRuleText": "",
       "shortAvailabilityWarning": "",
-      "displayEntryText": "focus_capacity_full",
+      "displayEntryText": "watch_5m_selection_completion_unproven",
       "displayRiskText": "押し目買い待ち",
-      "displayTargetText": "24851.83962233446",
+      "displayTargetText": "1269.7665566167277",
       "displayDirectionBadge": "🟢 買い",
-      "notificationDirectionText": "🟢 買いWatch：6367 ダイキン工業 focus_capacity_full",
-      "viewerDirectionText": "方向：🟢 買い"
-    },
-    {
-      "code": "4912",
-      "name": "ライオン",
-      "theme": "",
-      "tradeDirection": "LONG",
-      "stateClassification": "watch",
-      "reason": "focus_capacity_full",
-      "score": 68.13,
-      "entry": null,
-      "sl": 2322.276355755843,
-      "tp": 2454.591883035996,
-      "rr": 1.4999999999999958,
-      "shares": null,
-      "currentPrice": null,
-      "currentPriceValid": false,
-      "currentPriceInvalidReason": "current_price_not_required_for_watch_selection",
-      "lastCompletedClose": 2359.0,
-      "activeFocusPosition": false,
-      "entryPolicyVersion": "confirmed_1h_completed_5m_entry_v2_20260909",
-      "setupDiagnosticLong": {
-        "impulseStrengthATR": 4.585259283574162,
-        "pullbackDepthATR": 0.2874010866575949,
-        "setupType": "FRESH_TREND_PULLBACK",
-        "favorable": true,
-        "g4Passed": true,
-        "g4Reason": null,
-        "g5Passed": false,
-        "g5Reason": "reservation_price_not_applicable",
-        "atrRatio": 0.007692012945308136,
-        "lowVolatility": true,
-        "stage2Reason": "candidate",
-        "stage2Gate": null,
-        "stage2Terminal": "candidate",
-        "stage2EntryMode": "FRESH_TREND_PULLBACK_LONG",
-        "stage2RangePosition": null,
-        "stage2RangeLower": false,
-        "stage2SupportDistanceATR": null,
-        "stage2RoomATR": 4.345316371679203,
-        "stage2RoomBreak": true,
-        "stage2BreakdownRetest": false,
-        "selectionReason": "selected"
-      },
-      "setupDiagnosticShort": {
-        "impulseStrengthATR": null,
-        "pullbackDepthATR": null,
-        "setupType": "RANGE_WATCH",
-        "favorable": false,
-        "g4Passed": null,
-        "g4Reason": null,
-        "g5Passed": null,
-        "g5Reason": null
-      },
-      "directionLabel": "🟢 買い",
-      "stateLabel": "買い / 条件待ち",
-      "finalActionLabel": "保有上限（新規Focus停止）",
-      "finalAction": "WAIT",
-      "promotionHint": "新ルールの保有が上限に到達: 空くまで新規Focus停止",
-      "effectiveFrom": "2026-09-09T15:30:00+09:00",
-      "watchSelectionPolicyVersion": "confirmed_1h_stop_limit_reservation_v1_20260818",
-      "watchSelectionMethod": "confirmed_hourly_bars_daily_bars_existing_gates_score_capacity",
-      "continuationDiagnostic": {
-        "LONG": {
-          "volumeInput": {
-            "version": "continuation_volume_window_v1",
-            "barCount": 140,
-            "windowCount": 23,
-            "windowStartIndex": 117,
-            "insideCounts": {
-              "positive": 20,
-              "zero": 3
-            },
-            "outsideCounts": {
-              "zero": 16,
-              "positive": 101
-            },
-            "invalidCount": 19,
-            "samples": [
-              {
-                "index": 119,
-                "timestamp": 1795996800.0,
-                "state": "zero",
-                "inVolumeWindow": true
-              },
-              {
-                "index": 126,
-                "timestamp": 1796083200.0,
-                "state": "zero",
-                "inVolumeWindow": true
-              },
-              {
-                "index": 133,
-                "timestamp": 1796169600.0,
-                "state": "zero",
-                "inVolumeWindow": true
-              },
-              {
-                "index": 0,
-                "timestamp": 1793750400.0,
-                "state": "zero",
-                "inVolumeWindow": false
-              },
-              {
-                "index": 14,
-                "timestamp": 1793923200.0,
-                "state": "zero",
-                "inVolumeWindow": false
-              },
-              {
-                "index": 21,
-                "timestamp": 1794182400.0,
-                "state": "zero",
-                "inVolumeWindow": false
-              }
-            ],
-            "samplesTruncated": true,
-            "sourceHash": "bfc1980a9667f75d60d26e841876f902572772bd825f9adbbf79a536c184b375",
-            "inputHash": "39788aa099bc94b14780370f077d22ef611174433996b88b8e74affcd143d64f"
-          },
-          "status": "REJECTED",
-          "reason": "continuation_volume_zero"
-        },
-        "SHORT": {
-          "volumeInput": {
-            "version": "continuation_volume_window_v1",
-            "barCount": 140,
-            "windowCount": 23,
-            "windowStartIndex": 117,
-            "insideCounts": {
-              "positive": 20,
-              "zero": 3
-            },
-            "outsideCounts": {
-              "zero": 16,
-              "positive": 101
-            },
-            "invalidCount": 19,
-            "samples": [
-              {
-                "index": 119,
-                "timestamp": 1795996800.0,
-                "state": "zero",
-                "inVolumeWindow": true
-              },
-              {
-                "index": 126,
-                "timestamp": 1796083200.0,
-                "state": "zero",
-                "inVolumeWindow": true
-              },
-              {
-                "index": 133,
-                "timestamp": 1796169600.0,
-                "state": "zero",
-                "inVolumeWindow": true
-              },
-              {
-                "index": 0,
-                "timestamp": 1793750400.0,
-                "state": "zero",
-                "inVolumeWindow": false
-              },
-              {
-                "index": 14,
-                "timestamp": 1793923200.0,
-                "state": "zero",
-                "inVolumeWindow": false
-              },
-              {
-                "index": 21,
-                "timestamp": 1794182400.0,
-                "state": "zero",
-                "inVolumeWindow": false
-              }
-            ],
-            "samplesTruncated": true,
-            "sourceHash": "bfc1980a9667f75d60d26e841876f902572772bd825f9adbbf79a536c184b375",
-            "inputHash": "39788aa099bc94b14780370f077d22ef611174433996b88b8e74affcd143d64f"
-          },
-          "status": "REJECTED",
-          "reason": "continuation_volume_zero"
-        }
-      },
-      "tp1": 2454.591883035996,
-      "tp2": 2481.054988492027,
-      "tp3": 2533.9811994040883,
-      "plannedEntryPrice": 2375.202566667904,
-      "stopTriggerPrice": 2361.5,
-      "entryLowerPrice": 2361.5,
-      "entryUpperPrice": 2375.202566667904,
-      "invalidationPrice": 2353.0,
-      "setupType": "FRESH_TREND_PULLBACK",
-      "setupId": "fresh_trend_pullback_v1_20260731:LONG:1796169600:1796184000:1796187600",
-      "signalATR": 18.27008889053863,
-      "slBasis": "daily_atr_floor",
-      "tpSource": "fresh_structure_or_r",
-      "extension5dPct": 2.18,
-      "peakExtensionATR": 3.6545514140092776,
-      "rangePosition": null,
-      "rangeLower": false,
-      "impulseStrengthATR": 4.585259283574162,
-      "pullbackDepthATR": 0.2874010866575949,
-      "impulsePrice": 2358.5,
-      "impulseBasePrice": 2267.0,
-      "dailyATR": 66.15776364007684,
-      "entryMode": "FRESH_TREND_PULLBACK_LONG",
-      "emaFastHeld": true,
-      "emaMidHeld": true,
-      "watchId": "watch-626459350b9d7623e2211679",
-      "watchStartedAt": "2026-12-03T09:00:49+09:00",
-      "watchValidUntil": "2026-12-03T11:30:00+09:00",
-      "watchSourceBarStartAt": "2026-12-02T15:00:00+09:00",
-      "watchSourceBarCloseAt": "2026-12-02T15:30:00+09:00",
-      "watchSourceBarAvailableAt": "2026-12-03T09:00:16+09:00",
-      "watchEntryLowerPrice": 2361.5,
-      "watchEntryUpperPrice": 2375.202566667904,
-      "missingConditions": [
-        "focus_capacity_full"
-      ],
-      "entryRevalidated": false,
-      "entryRevalidationReason": "focus_capacity_full",
-      "watchSelectionRankPending": true,
-      "rank": 6,
-      "directionSymmetryPolicyVersion": "watch_direction_symmetry_v1_20261002",
-      "earningsEntryGuard": {
-        "policyVersion": "jpx_earnings_previous_business_day_v1_20261115",
-        "blocked": false,
-        "reason": "earnings_schedule_unconfirmed",
-        "calendarStatus": "CACHED",
-        "evaluatedAt": "2026-12-03T09:31:58+09:00",
-        "sourceUrl": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/index.html"
-      },
-      "selectionGuard": {
-        "policyVersion": "focus_cap5_selection_guard_v1_20260930",
-        "trigger": 2361.5,
-        "hourlyClose": 2359.0,
-        "watchStart5mClose": 2359.0,
-        "watchStart5mCloseAt": "2026-12-02T15:25:00+09:00",
-        "watchStart5mFinal": true,
-        "completionEvidenceVersion": "raw_5m_delay_v1",
-        "blocked": false,
-        "reasons": []
-      },
-      "marketGateBlocked": false,
-      "watchEntryPolicyVersion": "confirmed_1h_completed_5m_entry_v2_20260909",
-      "currentPrice1mDiagnostic": {
-        "currentPrice": 2367.5,
-        "currentPriceQuoteAt": "2026-12-03T09:19:13+09:00",
-        "currentPriceSource": "yahoo_focus_detection_1m_close",
-        "currentPriceAgeSeconds": 765.277,
-        "currentPriceSession": "morning",
-        "currentPriceValid": false,
-        "currentPriceInvalidReason": "current_price_stale"
-      },
-      "currentPrice5mDiagnostic": {
-        "valid": true,
-        "reason": null,
-        "price": 2365.5,
-        "barStartAt": "2026-12-03T09:05:00+09:00",
-        "barCloseAt": "2026-12-03T09:10:00+09:00",
-        "ageSeconds": 1318.277,
-        "session": "morning",
-        "bar": {
-          "t": 1796256300,
-          "o": 2373.5,
-          "h": 2374.0,
-          "l": 2359.0,
-          "c": 2365.5,
-          "v": 19500
-        },
-        "receivedAt": "2026-12-03T09:31:57.785682+09:00",
-        "providerMarketTime": "2026-12-03T09:19:13+09:00",
-        "decisionObservedAt": "2026-12-03T09:31:58.276628+09:00"
-      },
-      "shortTradeCaution": "",
-      "shortEntryCaution": "",
-      "shortExitRuleText": "",
-      "shortAvailabilityWarning": "",
-      "displayEntryText": "focus_capacity_full",
-      "displayRiskText": "押し目買い待ち",
-      "displayTargetText": "2454.591883035996",
-      "displayDirectionBadge": "🟢 買い",
-      "notificationDirectionText": "🟢 買いWatch：4912 ライオン focus_capacity_full",
+      "notificationDirectionText": "🟢 買いWatch：4373 シンプレクス・ホールディングス watch_5m_selection_completion_unproven",
       "viewerDirectionText": "方向：🟢 買い"
     },
     {
@@ -3584,29 +3005,29 @@
       "theme": "",
       "tradeDirection": "LONG",
       "stateClassification": "watch",
-      "reason": "watch_5m_trigger_not_reached",
-      "score": 67.88,
+      "reason": "watch_5m_selection_completion_unproven",
+      "score": 71.39,
       "entry": null,
-      "sl": 4368.193383231611,
-      "tp": 4691.035863645612,
-      "rr": 1.5,
+      "sl": 4356.254504988118,
+      "tp": 4680.95412825926,
+      "rr": 1.4999999999999964,
       "shares": null,
       "currentPrice": null,
       "currentPriceValid": false,
       "currentPriceInvalidReason": "current_price_not_required_for_watch_selection",
-      "lastCompletedClose": 4449.0,
+      "lastCompletedClose": 4412.0,
       "activeFocusPosition": false,
       "entryPolicyVersion": "confirmed_1h_completed_5m_entry_v2_20260909",
       "setupDiagnosticLong": {
-        "impulseStrengthATR": 4.477811693550754,
-        "pullbackDepthATR": 0.46389098034002246,
+        "impulseStrengthATR": 4.749360036814515,
+        "pullbackDepthATR": 1.7823236265756863,
         "setupType": "FRESH_TREND_PULLBACK",
         "favorable": true,
         "g4Passed": true,
         "g4Reason": null,
         "g5Passed": false,
         "g5Reason": "reservation_price_not_applicable",
-        "atrRatio": 0.009585056822176261,
+        "atrRatio": 0.009847930439218243,
         "lowVolatility": true,
         "stage2Reason": "candidate",
         "stage2Gate": null,
@@ -3615,7 +3036,7 @@
         "stage2RangePosition": null,
         "stage2RangeLower": false,
         "stage2SupportDistanceATR": null,
-        "stage2RoomATR": 4.493579626014253,
+        "stage2RoomATR": 4.409768458566804,
         "stage2RoomBreak": true,
         "stage2BreakdownRetest": false,
         "selectionReason": "selected"
@@ -3642,16 +3063,16 @@
         "LONG": {
           "volumeInput": {
             "version": "continuation_volume_window_v1",
-            "barCount": 140,
+            "barCount": 142,
             "windowCount": 23,
-            "windowStartIndex": 117,
+            "windowStartIndex": 119,
             "insideCounts": {
-              "positive": 20,
-              "zero": 3
+              "zero": 3,
+              "positive": 20
             },
             "outsideCounts": {
               "zero": 16,
-              "positive": 101
+              "positive": 103
             },
             "invalidCount": 19,
             "samples": [
@@ -3693,8 +3114,8 @@
               }
             ],
             "samplesTruncated": true,
-            "sourceHash": "e6ff5e240020696bcb3d755be4331d0e99e3f773f8058c40abb77ceff3c4ac9f",
-            "inputHash": "69bcc731b932e959981359d5704ce419eb3cfa2612f94aa3634099fd5cb617e2"
+            "sourceHash": "9500f36ff93de08c272fb8c1c3d4edf439e839a0fa2619bcf2e2e603f42b3158",
+            "inputHash": "4919525c646705af6d4cd92ec60cc6715daf64d718bee4268a244f893eedf0d7"
           },
           "status": "REJECTED",
           "reason": "continuation_volume_zero"
@@ -3702,16 +3123,16 @@
         "SHORT": {
           "volumeInput": {
             "version": "continuation_volume_window_v1",
-            "barCount": 140,
+            "barCount": 142,
             "windowCount": 23,
-            "windowStartIndex": 117,
+            "windowStartIndex": 119,
             "insideCounts": {
-              "positive": 20,
-              "zero": 3
+              "zero": 3,
+              "positive": 20
             },
             "outsideCounts": {
               "zero": 16,
-              "positive": 101
+              "positive": 103
             },
             "invalidCount": 19,
             "samples": [
@@ -3753,51 +3174,613 @@
               }
             ],
             "samplesTruncated": true,
-            "sourceHash": "e6ff5e240020696bcb3d755be4331d0e99e3f773f8058c40abb77ceff3c4ac9f",
-            "inputHash": "69bcc731b932e959981359d5704ce419eb3cfa2612f94aa3634099fd5cb617e2"
+            "sourceHash": "9500f36ff93de08c272fb8c1c3d4edf439e839a0fa2619bcf2e2e603f42b3158",
+            "inputHash": "4919525c646705af6d4cd92ec60cc6715daf64d718bee4268a244f893eedf0d7"
           },
           "status": "REJECTED",
           "reason": "continuation_volume_zero"
         }
       },
-      "tp1": 4691.035863645612,
-      "tp2": 4755.604359728412,
-      "tp3": 4884.741351894013,
-      "plannedEntryPrice": 4497.330375397211,
-      "stopTriggerPrice": 4465.0,
-      "entryLowerPrice": 4465.0,
-      "entryUpperPrice": 4497.330375397211,
-      "invalidationPrice": 4438.0,
+      "tp1": 4680.95412825926,
+      "tp2": 4745.894052913489,
+      "tp3": 4875.773902221946,
+      "plannedEntryPrice": 4486.134354296575,
+      "stopTriggerPrice": 4453.0,
+      "entryLowerPrice": 4453.0,
+      "entryUpperPrice": 4486.134354296575,
+      "invalidationPrice": 4385.0,
       "setupType": "FRESH_TREND_PULLBACK",
-      "setupId": "fresh_trend_pullback_v1_20260731:LONG:1796101200:1796184000:1796187600",
-      "signalATR": 43.107167196281566,
+      "setupId": "fresh_trend_pullback_v1_20260731:LONG:1796101200:1796187600:1796256000",
+      "signalATR": 44.17913906209992,
       "slBasis": "daily_atr_floor",
       "tpSource": "fresh_structure_or_r",
-      "extension5dPct": 2.41,
-      "peakExtensionATR": 3.19926989496305,
+      "extension5dPct": 1.99,
+      "peakExtensionATR": 3.1674032903020546,
       "rangePosition": null,
       "rangeLower": false,
-      "impulseStrengthATR": 4.477811693550754,
-      "pullbackDepthATR": 0.46389098034002246,
-      "impulsePrice": 4459.0,
+      "impulseStrengthATR": 4.749360036814515,
+      "pullbackDepthATR": 1.7823236265756863,
+      "impulsePrice": 4465.0,
       "impulseBasePrice": 4250.0,
-      "dailyATR": 161.42124020700018,
+      "dailyATR": 162.3498116355716,
       "entryMode": "FRESH_TREND_PULLBACK_LONG",
       "emaFastHeld": true,
       "emaMidHeld": true,
-      "watchId": "watch-054d6683bc68d6e82e1c0e0f",
-      "watchStartedAt": "2026-12-03T09:00:49+09:00",
+      "watchId": "watch-4a73d02587622ed5f31c3155",
+      "watchStartedAt": "2026-12-03T11:21:55+09:00",
       "watchValidUntil": "2026-12-03T11:30:00+09:00",
-      "watchSourceBarStartAt": "2026-12-02T15:00:00+09:00",
-      "watchSourceBarCloseAt": "2026-12-02T15:30:00+09:00",
-      "watchSourceBarAvailableAt": "2026-12-03T09:00:16+09:00",
-      "watchEntryLowerPrice": 4465.0,
-      "watchEntryUpperPrice": 4497.330375397211,
+      "watchSourceBarStartAt": "2026-12-03T10:00:00+09:00",
+      "watchSourceBarCloseAt": "2026-12-03T11:00:00+09:00",
+      "watchSourceBarAvailableAt": "2026-12-03T11:21:23+09:00",
+      "watchEntryLowerPrice": 4453.0,
+      "watchEntryUpperPrice": 4486.134354296575,
       "missingConditions": [
-        "watch_5m_trigger_not_reached"
+        "watch_5m_selection_completion_unproven"
       ],
       "entryRevalidated": false,
-      "entryRevalidationReason": "watch_5m_trigger_not_reached",
+      "entryRevalidationReason": "watch_5m_selection_completion_unproven",
+      "watchSelectionRankPending": true,
+      "rank": 5,
+      "directionSymmetryPolicyVersion": "watch_direction_symmetry_v1_20261002",
+      "earningsEntryGuard": {
+        "policyVersion": "jpx_earnings_previous_business_day_v1_20261115",
+        "blocked": false,
+        "reason": "earnings_schedule_unconfirmed",
+        "calendarStatus": "CACHED",
+        "evaluatedAt": "2026-12-03T11:28:29+09:00",
+        "sourceUrl": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/index.html"
+      },
+      "selectionGuard": {
+        "policyVersion": "focus_cap5_selection_guard_v1_20260930",
+        "trigger": 4453.0,
+        "hourlyClose": 4412.0,
+        "watchStart5mClose": null,
+        "watchStart5mCloseAt": null,
+        "watchStart5mFinal": false,
+        "completionEvidenceVersion": "raw_5m_delay_v1",
+        "blocked": false,
+        "reasons": []
+      },
+      "marketGateBlocked": false,
+      "watchEntryPolicyVersion": "confirmed_1h_completed_5m_entry_v2_20260909",
+      "currentPrice1mDiagnostic": {
+        "currentPrice": 4407.0,
+        "currentPriceQuoteAt": "2026-12-03T11:15:44+09:00",
+        "currentPriceSource": "yahoo_focus_detection_1m_close",
+        "currentPriceAgeSeconds": 765.341,
+        "currentPriceSession": "morning",
+        "currentPriceValid": false,
+        "currentPriceInvalidReason": "current_price_stale"
+      },
+      "currentPrice5mDiagnostic": {
+        "valid": false,
+        "reason": "watch_5m_before_watch",
+        "price": 4407.0,
+        "barStartAt": "2026-12-03T11:00:00+09:00",
+        "barCloseAt": "2026-12-03T11:05:00+09:00",
+        "ageSeconds": 1409.341,
+        "session": "morning",
+        "bar": {
+          "t": 1796263200,
+          "o": 4411.0,
+          "h": 4414.0,
+          "l": 4401.0,
+          "c": 4407.0,
+          "v": 10900
+        }
+      },
+      "shortTradeCaution": "",
+      "shortEntryCaution": "",
+      "shortExitRuleText": "",
+      "shortAvailabilityWarning": "",
+      "displayEntryText": "watch_5m_selection_completion_unproven",
+      "displayRiskText": "押し目買い待ち",
+      "displayTargetText": "4680.95412825926",
+      "displayDirectionBadge": "🟢 買い",
+      "notificationDirectionText": "🟢 買いWatch：4911 資生堂 watch_5m_selection_completion_unproven",
+      "viewerDirectionText": "方向：🟢 買い"
+    },
+    {
+      "code": "7733",
+      "name": "オリンパス",
+      "theme": "",
+      "tradeDirection": "LONG",
+      "stateClassification": "watch",
+      "reason": "watch_5m_selection_completion_unproven",
+      "score": 70.67,
+      "entry": null,
+      "sl": 1989.9758726783643,
+      "tp": 2103.3646758836358,
+      "rr": 1.4999999999999976,
+      "shares": null,
+      "currentPrice": null,
+      "currentPriceValid": false,
+      "currentPriceInvalidReason": "current_price_not_required_for_watch_selection",
+      "lastCompletedClose": 2012.0,
+      "activeFocusPosition": false,
+      "entryPolicyVersion": "confirmed_1h_completed_5m_entry_v2_20260909",
+      "setupDiagnosticLong": {
+        "impulseStrengthATR": 4.653346067982045,
+        "pullbackDepthATR": 0.8634889274644995,
+        "setupType": "FRESH_TREND_PULLBACK",
+        "favorable": true,
+        "g4Passed": true,
+        "g4Reason": null,
+        "g5Passed": false,
+        "g5Reason": "reservation_price_not_applicable",
+        "atrRatio": 0.009388409837008444,
+        "lowVolatility": true,
+        "stage2Reason": "candidate",
+        "stage2Gate": null,
+        "stage2Terminal": "candidate",
+        "stage2EntryMode": "FRESH_TREND_PULLBACK_LONG",
+        "stage2RangePosition": null,
+        "stage2RangeLower": false,
+        "stage2SupportDistanceATR": null,
+        "stage2RoomATR": 3.560362766043743,
+        "stage2RoomBreak": true,
+        "stage2BreakdownRetest": false,
+        "selectionReason": "selected"
+      },
+      "setupDiagnosticShort": {
+        "impulseStrengthATR": null,
+        "pullbackDepthATR": null,
+        "setupType": "RANGE_WATCH",
+        "favorable": false,
+        "g4Passed": null,
+        "g4Reason": null,
+        "g5Passed": null,
+        "g5Reason": null
+      },
+      "directionLabel": "🟢 買い",
+      "stateLabel": "買い / 条件待ち",
+      "finalActionLabel": "ENTRY待ち",
+      "finalAction": "WAIT",
+      "promotionHint": "完成5分足がENTRY帯で確定すればENTRY",
+      "effectiveFrom": "2026-09-09T15:30:00+09:00",
+      "watchSelectionPolicyVersion": "confirmed_1h_stop_limit_reservation_v1_20260818",
+      "watchSelectionMethod": "confirmed_hourly_bars_daily_bars_existing_gates_score_capacity",
+      "continuationDiagnostic": {
+        "LONG": {
+          "volumeInput": {
+            "version": "continuation_volume_window_v1",
+            "barCount": 142,
+            "windowCount": 23,
+            "windowStartIndex": 119,
+            "insideCounts": {
+              "zero": 3,
+              "positive": 20
+            },
+            "outsideCounts": {
+              "zero": 16,
+              "positive": 103
+            },
+            "invalidCount": 19,
+            "samples": [
+              {
+                "index": 119,
+                "timestamp": 1795996800.0,
+                "state": "zero",
+                "inVolumeWindow": true
+              },
+              {
+                "index": 126,
+                "timestamp": 1796083200.0,
+                "state": "zero",
+                "inVolumeWindow": true
+              },
+              {
+                "index": 133,
+                "timestamp": 1796169600.0,
+                "state": "zero",
+                "inVolumeWindow": true
+              },
+              {
+                "index": 0,
+                "timestamp": 1793750400.0,
+                "state": "zero",
+                "inVolumeWindow": false
+              },
+              {
+                "index": 14,
+                "timestamp": 1793923200.0,
+                "state": "zero",
+                "inVolumeWindow": false
+              },
+              {
+                "index": 21,
+                "timestamp": 1794182400.0,
+                "state": "zero",
+                "inVolumeWindow": false
+              }
+            ],
+            "samplesTruncated": true,
+            "sourceHash": "f0993d5d00128cd4ffd6984fdcf0bc6f1e79f3d6d21e60699df328bb162e0aeb",
+            "inputHash": "6f8d31d91bfde5baa377129a7e95ff0e8e6132920eebdb34bb45df20b08b9d5c"
+          },
+          "status": "REJECTED",
+          "reason": "continuation_volume_zero"
+        },
+        "SHORT": {
+          "volumeInput": {
+            "version": "continuation_volume_window_v1",
+            "barCount": 142,
+            "windowCount": 23,
+            "windowStartIndex": 119,
+            "insideCounts": {
+              "zero": 3,
+              "positive": 20
+            },
+            "outsideCounts": {
+              "zero": 16,
+              "positive": 103
+            },
+            "invalidCount": 19,
+            "samples": [
+              {
+                "index": 119,
+                "timestamp": 1795996800.0,
+                "state": "zero",
+                "inVolumeWindow": true
+              },
+              {
+                "index": 126,
+                "timestamp": 1796083200.0,
+                "state": "zero",
+                "inVolumeWindow": true
+              },
+              {
+                "index": 133,
+                "timestamp": 1796169600.0,
+                "state": "zero",
+                "inVolumeWindow": true
+              },
+              {
+                "index": 0,
+                "timestamp": 1793750400.0,
+                "state": "zero",
+                "inVolumeWindow": false
+              },
+              {
+                "index": 14,
+                "timestamp": 1793923200.0,
+                "state": "zero",
+                "inVolumeWindow": false
+              },
+              {
+                "index": 21,
+                "timestamp": 1794182400.0,
+                "state": "zero",
+                "inVolumeWindow": false
+              }
+            ],
+            "samplesTruncated": true,
+            "sourceHash": "f0993d5d00128cd4ffd6984fdcf0bc6f1e79f3d6d21e60699df328bb162e0aeb",
+            "inputHash": "6f8d31d91bfde5baa377129a7e95ff0e8e6132920eebdb34bb45df20b08b9d5c"
+          },
+          "status": "REJECTED",
+          "reason": "continuation_volume_zero"
+        }
+      },
+      "tp1": 2103.3646758836358,
+      "tp2": 2127.331393960473,
+      "tp3": 2184.187393960473,
+      "plannedEntryPrice": 2035.331393960473,
+      "stopTriggerPrice": 2021.0,
+      "entryLowerPrice": 2021.0,
+      "entryUpperPrice": 2035.331393960473,
+      "invalidationPrice": 2010.5,
+      "setupType": "FRESH_TREND_PULLBACK",
+      "setupId": "fresh_trend_pullback_v1_20260731:LONG:1796083200:1796256000:1796259600",
+      "signalATR": 19.108525280630612,
+      "slBasis": "daily_atr_floor",
+      "tpSource": "fresh_structure_or_r",
+      "extension5dPct": 1.93,
+      "peakExtensionATR": 3.3275200196191412,
+      "rangePosition": null,
+      "rangeLower": false,
+      "impulseStrengthATR": 4.653346067982045,
+      "pullbackDepthATR": 0.8634889274644995,
+      "impulsePrice": 2027.0,
+      "impulseBasePrice": 1935.0,
+      "dailyATR": 56.69440160263563,
+      "entryMode": "FRESH_TREND_PULLBACK_LONG",
+      "emaFastHeld": true,
+      "emaMidHeld": true,
+      "watchId": "watch-c6c6d1bffb91a33fe10d654d",
+      "watchStartedAt": "2026-12-03T11:21:55+09:00",
+      "watchValidUntil": "2026-12-03T11:30:00+09:00",
+      "watchSourceBarStartAt": "2026-12-03T10:00:00+09:00",
+      "watchSourceBarCloseAt": "2026-12-03T11:00:00+09:00",
+      "watchSourceBarAvailableAt": "2026-12-03T11:21:40+09:00",
+      "watchEntryLowerPrice": 2021.0,
+      "watchEntryUpperPrice": 2035.331393960473,
+      "missingConditions": [
+        "watch_5m_selection_completion_unproven"
+      ],
+      "entryRevalidated": false,
+      "entryRevalidationReason": "watch_5m_selection_completion_unproven",
+      "watchSelectionRankPending": true,
+      "rank": 6,
+      "directionSymmetryPolicyVersion": "watch_direction_symmetry_v1_20261002",
+      "earningsEntryGuard": {
+        "policyVersion": "jpx_earnings_previous_business_day_v1_20261115",
+        "blocked": false,
+        "reason": "earnings_schedule_unconfirmed",
+        "calendarStatus": "CACHED",
+        "evaluatedAt": "2026-12-03T11:28:29+09:00",
+        "sourceUrl": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/index.html"
+      },
+      "selectionGuard": {
+        "policyVersion": "focus_cap5_selection_guard_v1_20260930",
+        "trigger": 2021.0,
+        "hourlyClose": 2012.0,
+        "watchStart5mClose": null,
+        "watchStart5mCloseAt": null,
+        "watchStart5mFinal": false,
+        "completionEvidenceVersion": "raw_5m_delay_v1",
+        "blocked": false,
+        "reasons": []
+      },
+      "marketGateBlocked": false,
+      "watchEntryPolicyVersion": "confirmed_1h_completed_5m_entry_v2_20260909",
+      "currentPrice1mDiagnostic": {
+        "currentPrice": 2004.5,
+        "currentPriceQuoteAt": "2026-12-03T11:15:42+09:00",
+        "currentPriceSource": "yahoo_focus_detection_1m_close",
+        "currentPriceAgeSeconds": 767.341,
+        "currentPriceSession": "morning",
+        "currentPriceValid": false,
+        "currentPriceInvalidReason": "current_price_stale"
+      },
+      "currentPrice5mDiagnostic": {
+        "valid": false,
+        "reason": "watch_5m_before_watch",
+        "price": 2000.0,
+        "barStartAt": "2026-12-03T11:00:00+09:00",
+        "barCloseAt": "2026-12-03T11:05:00+09:00",
+        "ageSeconds": 1409.341,
+        "session": "morning",
+        "bar": {
+          "t": 1796263200,
+          "o": 2012.0,
+          "h": 2012.0,
+          "l": 1999.5,
+          "c": 2000.0,
+          "v": 34800
+        }
+      },
+      "shortTradeCaution": "",
+      "shortEntryCaution": "",
+      "shortExitRuleText": "",
+      "shortAvailabilityWarning": "",
+      "displayEntryText": "watch_5m_selection_completion_unproven",
+      "displayRiskText": "押し目買い待ち",
+      "displayTargetText": "2103.3646758836358",
+      "displayDirectionBadge": "🟢 買い",
+      "notificationDirectionText": "🟢 買いWatch：7733 オリンパス watch_5m_selection_completion_unproven",
+      "viewerDirectionText": "方向：🟢 買い"
+    },
+    {
+      "code": "9009",
+      "name": "京成電鉄",
+      "theme": "",
+      "tradeDirection": "LONG",
+      "stateClassification": "watch",
+      "reason": "watch_5m_selection_completion_unproven",
+      "score": 70.13,
+      "entry": null,
+      "sl": 1625.1547488783233,
+      "tp": 1705.4341669905807,
+      "rr": 1.5000000000000036,
+      "shares": null,
+      "currentPrice": null,
+      "currentPriceValid": false,
+      "currentPriceInvalidReason": "current_price_not_required_for_watch_selection",
+      "lastCompletedClose": 1632.0,
+      "activeFocusPosition": false,
+      "entryPolicyVersion": "confirmed_1h_completed_5m_entry_v2_20260909",
+      "setupDiagnosticLong": {
+        "impulseStrengthATR": 6.838320915855402,
+        "pullbackDepthATR": 0.8986806470837042,
+        "setupType": "FRESH_TREND_PULLBACK",
+        "favorable": true,
+        "g4Passed": true,
+        "g4Reason": null,
+        "g5Passed": false,
+        "g5Reason": "reservation_price_not_applicable",
+        "atrRatio": 0.00906433657561335,
+        "lowVolatility": true,
+        "stage2Reason": "candidate",
+        "stage2Gate": null,
+        "stage2Terminal": "candidate",
+        "stage2EntryMode": "FRESH_TREND_PULLBACK_LONG",
+        "stage2RangePosition": null,
+        "stage2RangeLower": false,
+        "stage2SupportDistanceATR": null,
+        "stage2RoomATR": 3.206469307405636,
+        "stage2RoomBreak": true,
+        "stage2BreakdownRetest": false,
+        "selectionReason": "selected"
+      },
+      "setupDiagnosticShort": {
+        "impulseStrengthATR": null,
+        "pullbackDepthATR": null,
+        "setupType": "RANGE_WATCH",
+        "favorable": false,
+        "g4Passed": null,
+        "g4Reason": null,
+        "g5Passed": null,
+        "g5Reason": null
+      },
+      "directionLabel": "🟢 買い",
+      "stateLabel": "買い / 条件待ち",
+      "finalActionLabel": "ENTRY待ち",
+      "finalAction": "WAIT",
+      "promotionHint": "完成5分足がENTRY帯で確定すればENTRY",
+      "effectiveFrom": "2026-09-09T15:30:00+09:00",
+      "watchSelectionPolicyVersion": "confirmed_1h_stop_limit_reservation_v1_20260818",
+      "watchSelectionMethod": "confirmed_hourly_bars_daily_bars_existing_gates_score_capacity",
+      "continuationDiagnostic": {
+        "LONG": {
+          "volumeInput": {
+            "version": "continuation_volume_window_v1",
+            "barCount": 142,
+            "windowCount": 23,
+            "windowStartIndex": 119,
+            "insideCounts": {
+              "zero": 3,
+              "positive": 20
+            },
+            "outsideCounts": {
+              "zero": 16,
+              "positive": 103
+            },
+            "invalidCount": 19,
+            "samples": [
+              {
+                "index": 119,
+                "timestamp": 1795996800.0,
+                "state": "zero",
+                "inVolumeWindow": true
+              },
+              {
+                "index": 126,
+                "timestamp": 1796083200.0,
+                "state": "zero",
+                "inVolumeWindow": true
+              },
+              {
+                "index": 133,
+                "timestamp": 1796169600.0,
+                "state": "zero",
+                "inVolumeWindow": true
+              },
+              {
+                "index": 0,
+                "timestamp": 1793750400.0,
+                "state": "zero",
+                "inVolumeWindow": false
+              },
+              {
+                "index": 14,
+                "timestamp": 1793923200.0,
+                "state": "zero",
+                "inVolumeWindow": false
+              },
+              {
+                "index": 21,
+                "timestamp": 1794182400.0,
+                "state": "zero",
+                "inVolumeWindow": false
+              }
+            ],
+            "samplesTruncated": true,
+            "sourceHash": "77fe94959b5ee54bbeb212e5375ac2bf150132fa9f7b818d1c60146af6d2def7",
+            "inputHash": "d8d3838ca620f64088f69f9e783088dca4aa660e51bef4aabaf0eae02ea960be"
+          },
+          "status": "REJECTED",
+          "reason": "continuation_volume_zero"
+        },
+        "SHORT": {
+          "volumeInput": {
+            "version": "continuation_volume_window_v1",
+            "barCount": 142,
+            "windowCount": 23,
+            "windowStartIndex": 119,
+            "insideCounts": {
+              "zero": 3,
+              "positive": 20
+            },
+            "outsideCounts": {
+              "zero": 16,
+              "positive": 103
+            },
+            "invalidCount": 19,
+            "samples": [
+              {
+                "index": 119,
+                "timestamp": 1795996800.0,
+                "state": "zero",
+                "inVolumeWindow": true
+              },
+              {
+                "index": 126,
+                "timestamp": 1796083200.0,
+                "state": "zero",
+                "inVolumeWindow": true
+              },
+              {
+                "index": 133,
+                "timestamp": 1796169600.0,
+                "state": "zero",
+                "inVolumeWindow": true
+              },
+              {
+                "index": 0,
+                "timestamp": 1793750400.0,
+                "state": "zero",
+                "inVolumeWindow": false
+              },
+              {
+                "index": 14,
+                "timestamp": 1793923200.0,
+                "state": "zero",
+                "inVolumeWindow": false
+              },
+              {
+                "index": 21,
+                "timestamp": 1794182400.0,
+                "state": "zero",
+                "inVolumeWindow": false
+              }
+            ],
+            "samplesTruncated": true,
+            "sourceHash": "77fe94959b5ee54bbeb212e5375ac2bf150132fa9f7b818d1c60146af6d2def7",
+            "inputHash": "d8d3838ca620f64088f69f9e783088dca4aa660e51bef4aabaf0eae02ea960be"
+          },
+          "status": "REJECTED",
+          "reason": "continuation_volume_zero"
+        }
+      },
+      "tp1": 1705.4341669905807,
+      "tp2": 1760.2665161232262,
+      "tp3": 1823.9205161232262,
+      "plannedEntryPrice": 1657.2665161232262,
+      "stopTriggerPrice": 1646.0,
+      "entryLowerPrice": 1646.0,
+      "entryUpperPrice": 1657.2665161232262,
+      "invalidationPrice": 1631.5,
+      "setupType": "FRESH_TREND_PULLBACK",
+      "setupId": "fresh_trend_pullback_v1_20260731:LONG:1795564800:1796256000:1796259600",
+      "signalATR": 15.02202149763507,
+      "slBasis": "daily_atr_floor",
+      "tpSource": "fresh_structure_or_r",
+      "extension5dPct": 2.36,
+      "peakExtensionATR": 2.7244048901265727,
+      "rangePosition": null,
+      "rangeLower": false,
+      "impulseStrengthATR": 6.838320915855402,
+      "pullbackDepthATR": 0.8986806470837042,
+      "impulsePrice": 1645.0,
+      "impulseBasePrice": 1542.0,
+      "dailyATR": 40.13970905612856,
+      "entryMode": "FRESH_TREND_PULLBACK_LONG",
+      "emaFastHeld": true,
+      "emaMidHeld": true,
+      "watchId": "watch-bfc99590308ba6219abaa260",
+      "watchStartedAt": "2026-12-03T11:21:55+09:00",
+      "watchValidUntil": "2026-12-03T11:30:00+09:00",
+      "watchSourceBarStartAt": "2026-12-03T10:00:00+09:00",
+      "watchSourceBarCloseAt": "2026-12-03T11:00:00+09:00",
+      "watchSourceBarAvailableAt": "2026-12-03T11:21:47+09:00",
+      "watchEntryLowerPrice": 1646.0,
+      "watchEntryUpperPrice": 1657.2665161232262,
+      "missingConditions": [
+        "watch_5m_selection_completion_unproven"
+      ],
+      "entryRevalidated": false,
+      "entryRevalidationReason": "watch_5m_selection_completion_unproven",
       "watchSelectionRankPending": true,
       "rank": 7,
       "directionSymmetryPolicyVersion": "watch_direction_symmetry_v1_20261002",
@@ -3806,16 +3789,16 @@
         "blocked": false,
         "reason": "earnings_schedule_unconfirmed",
         "calendarStatus": "CACHED",
-        "evaluatedAt": "2026-12-03T09:31:58+09:00",
+        "evaluatedAt": "2026-12-03T11:28:29+09:00",
         "sourceUrl": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/index.html"
       },
       "selectionGuard": {
         "policyVersion": "focus_cap5_selection_guard_v1_20260930",
-        "trigger": 4465.0,
-        "hourlyClose": 4449.0,
-        "watchStart5mClose": 4449.0,
-        "watchStart5mCloseAt": "2026-12-02T15:25:00+09:00",
-        "watchStart5mFinal": true,
+        "trigger": 1646.0,
+        "hourlyClose": 1632.0,
+        "watchStart5mClose": null,
+        "watchStart5mCloseAt": null,
+        "watchStart5mFinal": false,
         "completionEvidenceVersion": "raw_5m_delay_v1",
         "blocked": false,
         "reasons": []
@@ -3823,74 +3806,71 @@
       "marketGateBlocked": false,
       "watchEntryPolicyVersion": "confirmed_1h_completed_5m_entry_v2_20260909",
       "currentPrice1mDiagnostic": {
-        "currentPrice": 4422.0,
-        "currentPriceQuoteAt": "2026-12-03T09:19:13+09:00",
+        "currentPrice": 1628.5,
+        "currentPriceQuoteAt": "2026-12-03T11:15:36+09:00",
         "currentPriceSource": "yahoo_focus_detection_1m_close",
-        "currentPriceAgeSeconds": 765.277,
+        "currentPriceAgeSeconds": 773.341,
         "currentPriceSession": "morning",
         "currentPriceValid": false,
         "currentPriceInvalidReason": "current_price_stale"
       },
       "currentPrice5mDiagnostic": {
-        "valid": true,
-        "reason": null,
-        "price": 4420.0,
-        "barStartAt": "2026-12-03T09:05:00+09:00",
-        "barCloseAt": "2026-12-03T09:10:00+09:00",
-        "ageSeconds": 1318.277,
+        "valid": false,
+        "reason": "watch_5m_before_watch",
+        "price": 1627.5,
+        "barStartAt": "2026-12-03T11:00:00+09:00",
+        "barCloseAt": "2026-12-03T11:05:00+09:00",
+        "ageSeconds": 1409.341,
         "session": "morning",
         "bar": {
-          "t": 1796256300,
-          "o": 4450.0,
-          "h": 4453.0,
-          "l": 4405.0,
-          "c": 4420.0,
-          "v": 52700
-        },
-        "receivedAt": "2026-12-03T09:31:57.790685+09:00",
-        "providerMarketTime": "2026-12-03T09:19:13+09:00",
-        "decisionObservedAt": "2026-12-03T09:31:58.276628+09:00"
+          "t": 1796263200,
+          "o": 1631.0,
+          "h": 1632.0,
+          "l": 1627.0,
+          "c": 1627.5,
+          "v": 12700
+        }
       },
       "shortTradeCaution": "",
       "shortEntryCaution": "",
       "shortExitRuleText": "",
       "shortAvailabilityWarning": "",
-      "displayEntryText": "watch_5m_trigger_not_reached",
+      "displayEntryText": "watch_5m_selection_completion_unproven",
       "displayRiskText": "押し目買い待ち",
-      "displayTargetText": "4691.035863645612",
+      "displayTargetText": "1705.4341669905807",
       "displayDirectionBadge": "🟢 買い",
-      "notificationDirectionText": "🟢 買いWatch：4911 資生堂 watch_5m_trigger_not_reached",
+      "notificationDirectionText": "🟢 買いWatch：9009 京成電鉄 watch_5m_selection_completion_unproven",
       "viewerDirectionText": "方向：🟢 買い"
     },
     {
-      "code": "5233",
-      "name": "太平洋セメント",
+      "code": "9735",
+      "name": "セコム",
       "theme": "",
       "tradeDirection": "LONG",
       "stateClassification": "watch",
       "reason": "watch_5m_selection_completion_unproven",
-      "score": 66.15,
+      "score": 69.64,
       "entry": null,
-      "sl": 3851.0206782555956,
-      "tp": 4097.233977114073,
-      "rr": 1.4999999999999978,
+      "sl": 7648.8582388987425,
+      "tp": 8021.6134345360315,
+      "rr": 1.499999999999997,
       "shares": null,
       "currentPrice": null,
       "currentPriceValid": false,
       "currentPriceInvalidReason": "current_price_not_required_for_watch_selection",
-      "lastCompletedClose": 3919.0,
+      "lastCompletedClose": 7715.0,
       "activeFocusPosition": false,
       "entryPolicyVersion": "confirmed_1h_completed_5m_entry_v2_20260909",
       "setupDiagnosticLong": {
-        "impulseStrengthATR": 6.609954551216978,
-        "pullbackDepthATR": 0.6217693050093924,
+        "impulseStrengthATR": 4.4580306832739724,
+        "pullbackDepthATR": 0.3836716707545841,
         "setupType": "FRESH_TREND_PULLBACK",
         "favorable": true,
         "g4Passed": true,
         "g4Reason": null,
         "g5Passed": false,
         "g5Reason": "reservation_price_not_applicable",
-        "atrRatio": 0.0069227215793280835,
+        "atrRatio": 0.007687534573155175,
         "lowVolatility": true,
         "stage2Reason": "candidate",
         "stage2Gate": null,
@@ -3899,7 +3879,7 @@
         "stage2RangePosition": null,
         "stage2RangeLower": false,
         "stage2SupportDistanceATR": null,
-        "stage2RoomATR": 5.403101354657836,
+        "stage2RoomATR": 3.7308419658941845,
         "stage2RoomBreak": true,
         "stage2BreakdownRetest": false,
         "selectionReason": "selected"
@@ -3926,16 +3906,16 @@
         "LONG": {
           "volumeInput": {
             "version": "continuation_volume_window_v1",
-            "barCount": 140,
+            "barCount": 142,
             "windowCount": 23,
-            "windowStartIndex": 117,
+            "windowStartIndex": 119,
             "insideCounts": {
-              "positive": 20,
-              "zero": 3
+              "zero": 3,
+              "positive": 20
             },
             "outsideCounts": {
               "zero": 16,
-              "positive": 101
+              "positive": 103
             },
             "invalidCount": 19,
             "samples": [
@@ -3977,8 +3957,8 @@
               }
             ],
             "samplesTruncated": true,
-            "sourceHash": "165eeee906a287e6ff700786001d56df1d0beb339025ba2b4b8c210942a32eb9",
-            "inputHash": "2ffdb98a268a484bd81e6847c7706046f69c2671c82222410297d93278a16ed4"
+            "sourceHash": "0aac106231333ab95227ce4f3c0de4f9305c7bac69198756e3ea7fe1c2c6f3d5",
+            "inputHash": "5a8cbfca0b35a158b1bb2fd95537d3d18853591b9c660e27cdd0951bbfac05c6"
           },
           "status": "REJECTED",
           "reason": "continuation_volume_zero"
@@ -3986,16 +3966,16 @@
         "SHORT": {
           "volumeInput": {
             "version": "continuation_volume_window_v1",
-            "barCount": 140,
+            "barCount": 142,
             "windowCount": 23,
-            "windowStartIndex": 117,
+            "windowStartIndex": 119,
             "insideCounts": {
-              "positive": 20,
-              "zero": 3
+              "zero": 3,
+              "positive": 20
             },
             "outsideCounts": {
               "zero": 16,
-              "positive": 101
+              "positive": 103
             },
             "invalidCount": 19,
             "samples": [
@@ -4037,46 +4017,46 @@
               }
             ],
             "samplesTruncated": true,
-            "sourceHash": "165eeee906a287e6ff700786001d56df1d0beb339025ba2b4b8c210942a32eb9",
-            "inputHash": "2ffdb98a268a484bd81e6847c7706046f69c2671c82222410297d93278a16ed4"
+            "sourceHash": "0aac106231333ab95227ce4f3c0de4f9305c7bac69198756e3ea7fe1c2c6f3d5",
+            "inputHash": "5a8cbfca0b35a158b1bb2fd95537d3d18853591b9c660e27cdd0951bbfac05c6"
           },
           "status": "REJECTED",
           "reason": "continuation_volume_zero"
         }
       },
-      "tp1": 4097.233977114073,
-      "tp2": 4146.476636885769,
-      "tp3": 4252.071997798987,
-      "plannedEntryPrice": 3949.5059977989868,
-      "stopTriggerPrice": 3929.0,
-      "entryLowerPrice": 3929.0,
-      "entryUpperPrice": 3949.5059977989868,
-      "invalidationPrice": 3914.0,
+      "tp1": 8021.6134345360315,
+      "tp2": 8096.16447366349,
+      "tp3": 8245.266551918405,
+      "plannedEntryPrice": 7797.960317153658,
+      "stopTriggerPrice": 7753.0,
+      "entryLowerPrice": 7753.0,
+      "entryUpperPrice": 7797.960317153658,
+      "invalidationPrice": 7704.0,
       "setupType": "FRESH_TREND_PULLBACK",
-      "setupId": "fresh_trend_pullback_v1_20260731:LONG:1795654800:1796187600:1796191200",
-      "signalATR": 27.34133039864874,
+      "setupId": "fresh_trend_pullback_v1_20260731:LONG:1796176800:1796256000:1796259600",
+      "signalATR": 59.94708953821084,
       "slBasis": "daily_atr_floor",
       "tpSource": "fresh_structure_or_r",
-      "extension5dPct": 4.81,
-      "peakExtensionATR": 2.298567752782366,
+      "extension5dPct": 2.08,
+      "peakExtensionATR": 2.527090711873547,
       "rangePosition": null,
       "rangeLower": false,
-      "impulseStrengthATR": 6.609954551216978,
-      "pullbackDepthATR": 0.6217693050093924,
-      "impulsePrice": 3931.0,
-      "impulseBasePrice": 3744.0,
-      "dailyATR": 123.10664942923881,
+      "impulseStrengthATR": 4.4580306832739724,
+      "pullbackDepthATR": 0.3836716707545841,
+      "impulsePrice": 7727.0,
+      "impulseBasePrice": 7456.0,
+      "dailyATR": 186.37759781864517,
       "entryMode": "FRESH_TREND_PULLBACK_LONG",
       "emaFastHeld": true,
       "emaMidHeld": true,
-      "watchId": "watch-10aa2633ca63053d913e30b5",
-      "watchStartedAt": "2026-12-03T09:19:16+09:00",
+      "watchId": "watch-52473163e025eb4d2b5c127f",
+      "watchStartedAt": "2026-12-03T11:21:55+09:00",
       "watchValidUntil": "2026-12-03T11:30:00+09:00",
-      "watchSourceBarStartAt": "2026-12-02T15:00:00+09:00",
-      "watchSourceBarCloseAt": "2026-12-02T15:30:00+09:00",
-      "watchSourceBarAvailableAt": "2026-12-03T09:18:44+09:00",
-      "watchEntryLowerPrice": 3929.0,
-      "watchEntryUpperPrice": 3949.5059977989868,
+      "watchSourceBarStartAt": "2026-12-03T10:00:00+09:00",
+      "watchSourceBarCloseAt": "2026-12-03T11:00:00+09:00",
+      "watchSourceBarAvailableAt": "2026-12-03T11:21:50+09:00",
+      "watchEntryLowerPrice": 7753.0,
+      "watchEntryUpperPrice": 7797.960317153658,
       "missingConditions": [
         "watch_5m_selection_completion_unproven"
       ],
@@ -4090,13 +4070,13 @@
         "blocked": false,
         "reason": "earnings_schedule_unconfirmed",
         "calendarStatus": "CACHED",
-        "evaluatedAt": "2026-12-03T09:31:58+09:00",
+        "evaluatedAt": "2026-12-03T11:28:29+09:00",
         "sourceUrl": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/index.html"
       },
       "selectionGuard": {
         "policyVersion": "focus_cap5_selection_guard_v1_20260930",
-        "trigger": 3929.0,
-        "hourlyClose": 3919.0,
+        "trigger": 7753.0,
+        "hourlyClose": 7715.0,
         "watchStart5mClose": null,
         "watchStart5mCloseAt": null,
         "watchStart5mFinal": false,
@@ -4107,10 +4087,10 @@
       "marketGateBlocked": false,
       "watchEntryPolicyVersion": "confirmed_1h_completed_5m_entry_v2_20260909",
       "currentPrice1mDiagnostic": {
-        "currentPrice": 3940.0,
-        "currentPriceQuoteAt": "2026-12-03T09:19:11+09:00",
+        "currentPrice": 7715.0,
+        "currentPriceQuoteAt": "2026-12-03T11:15:02+09:00",
         "currentPriceSource": "yahoo_focus_detection_1m_close",
-        "currentPriceAgeSeconds": 767.277,
+        "currentPriceAgeSeconds": 807.341,
         "currentPriceSession": "morning",
         "currentPriceValid": false,
         "currentPriceInvalidReason": "current_price_stale"
@@ -4118,18 +4098,18 @@
       "currentPrice5mDiagnostic": {
         "valid": false,
         "reason": "watch_5m_before_watch",
-        "price": 3947.0,
-        "barStartAt": "2026-12-03T09:05:00+09:00",
-        "barCloseAt": "2026-12-03T09:10:00+09:00",
-        "ageSeconds": 1318.277,
+        "price": 7707.0,
+        "barStartAt": "2026-12-03T11:00:00+09:00",
+        "barCloseAt": "2026-12-03T11:05:00+09:00",
+        "ageSeconds": 1409.341,
         "session": "morning",
         "bar": {
-          "t": 1796256300,
-          "o": 3929.0,
-          "h": 3950.0,
-          "l": 3924.0,
-          "c": 3947.0,
-          "v": 53300
+          "t": 1796263200,
+          "o": 7715.0,
+          "h": 7718.0,
+          "l": 7701.0,
+          "c": 7707.0,
+          "v": 8600
         }
       },
       "shortTradeCaution": "",
@@ -4138,40 +4118,40 @@
       "shortAvailabilityWarning": "",
       "displayEntryText": "watch_5m_selection_completion_unproven",
       "displayRiskText": "押し目買い待ち",
-      "displayTargetText": "4097.233977114073",
+      "displayTargetText": "8021.6134345360315",
       "displayDirectionBadge": "🟢 買い",
-      "notificationDirectionText": "🟢 買いWatch：5233 太平洋セメント watch_5m_selection_completion_unproven",
+      "notificationDirectionText": "🟢 買いWatch：9735 セコム watch_5m_selection_completion_unproven",
       "viewerDirectionText": "方向：🟢 買い"
     },
     {
-      "code": "9101",
-      "name": "日本郵船",
+      "code": "4151",
+      "name": "協和キリン",
       "theme": "",
       "tradeDirection": "LONG",
       "stateClassification": "watch",
-      "reason": "watch_5m_trigger_not_reached",
-      "score": 65.28,
+      "reason": "watch_5m_selection_completion_unproven",
+      "score": 67.68,
       "entry": null,
-      "sl": 6749.691026270241,
-      "tp": 7099.217019480564,
-      "rr": 1.5,
+      "sl": 2718.563094258377,
+      "tp": 2860.1162108514463,
+      "rr": 1.500000000000004,
       "shares": null,
       "currentPrice": null,
       "currentPriceValid": false,
       "currentPriceInvalidReason": "current_price_not_required_for_watch_selection",
-      "lastCompletedClose": 6845.0,
+      "lastCompletedClose": 2751.0,
       "activeFocusPosition": false,
       "entryPolicyVersion": "confirmed_1h_completed_5m_entry_v2_20260909",
       "setupDiagnosticLong": {
-        "impulseStrengthATR": 5.957507966375112,
-        "pullbackDepthATR": 1.8623007284792275,
+        "impulseStrengthATR": 3.0208018064902755,
+        "pullbackDepthATR": 0.7417134472036727,
         "setupType": "FRESH_TREND_PULLBACK",
         "favorable": true,
         "g4Passed": true,
         "g4Reason": null,
         "g5Passed": false,
         "g5Reason": "reservation_price_not_applicable",
-        "atrRatio": 0.005322382925097431,
+        "atrRatio": 0.008015967636091092,
         "lowVolatility": true,
         "stage2Reason": "candidate",
         "stage2Gate": null,
@@ -4180,7 +4160,7 @@
         "stage2RangePosition": null,
         "stage2RangeLower": false,
         "stage2SupportDistanceATR": null,
-        "stage2RoomATR": 5.719220193590715,
+        "stage2RoomATR": 3.817885457115233,
         "stage2RoomBreak": true,
         "stage2BreakdownRetest": false,
         "selectionReason": "selected"
@@ -4207,16 +4187,16 @@
         "LONG": {
           "volumeInput": {
             "version": "continuation_volume_window_v1",
-            "barCount": 140,
+            "barCount": 142,
             "windowCount": 23,
-            "windowStartIndex": 117,
+            "windowStartIndex": 119,
             "insideCounts": {
-              "positive": 20,
-              "zero": 3
+              "zero": 3,
+              "positive": 20
             },
             "outsideCounts": {
               "zero": 16,
-              "positive": 101
+              "positive": 103
             },
             "invalidCount": 19,
             "samples": [
@@ -4258,8 +4238,8 @@
               }
             ],
             "samplesTruncated": true,
-            "sourceHash": "ff5802b6ff263ec14b9db0e4a371bb85bfc48a477365ea75a3917cebec22ca69",
-            "inputHash": "a702b8118f2d06e3489608a461edc621422a91eba4658d75693bf5077bb3ba09"
+            "sourceHash": "1b4343263d709dabc4bf58348acb84485a90fd4e9f9db1699d5cea3e08f7306f",
+            "inputHash": "59f7ca398722d8803760429f10f5f956a488b87c02d033fd9eeec417ccb6206c"
           },
           "status": "REJECTED",
           "reason": "continuation_volume_zero"
@@ -4267,16 +4247,16 @@
         "SHORT": {
           "volumeInput": {
             "version": "continuation_volume_window_v1",
-            "barCount": 140,
+            "barCount": 142,
             "windowCount": 23,
-            "windowStartIndex": 117,
+            "windowStartIndex": 119,
             "insideCounts": {
-              "positive": 20,
-              "zero": 3
+              "zero": 3,
+              "positive": 20
             },
             "outsideCounts": {
               "zero": 16,
-              "positive": 101
+              "positive": 103
             },
             "invalidCount": 19,
             "samples": [
@@ -4318,51 +4298,51 @@
               }
             ],
             "samplesTruncated": true,
-            "sourceHash": "ff5802b6ff263ec14b9db0e4a371bb85bfc48a477365ea75a3917cebec22ca69",
-            "inputHash": "a702b8118f2d06e3489608a461edc621422a91eba4658d75693bf5077bb3ba09"
+            "sourceHash": "1b4343263d709dabc4bf58348acb84485a90fd4e9f9db1699d5cea3e08f7306f",
+            "inputHash": "59f7ca398722d8803760429f10f5f956a488b87c02d033fd9eeec417ccb6206c"
           },
           "status": "REJECTED",
           "reason": "continuation_volume_zero"
         }
       },
-      "tp1": 7099.217019480564,
-      "tp2": 7169.1222181226285,
-      "tp3": 7308.932615406758,
-      "plannedEntryPrice": 6889.50142355437,
-      "stopTriggerPrice": 6862.0,
-      "entryLowerPrice": 6862.0,
-      "entryUpperPrice": 6889.50142355437,
-      "invalidationPrice": 6813.0,
+      "tp1": 2860.1162108514463,
+      "tp2": 2888.42683417006,
+      "tp3": 2945.0480808072875,
+      "plannedEntryPrice": 2775.1843408956047,
+      "stopTriggerPrice": 2758.5,
+      "entryLowerPrice": 2758.5,
+      "entryUpperPrice": 2775.1843408956047,
+      "invalidationPrice": 2744.0,
       "setupType": "FRESH_TREND_PULLBACK",
-      "setupId": "fresh_trend_pullback_v1_20260731:LONG:1795651200:1796173200:1796191200",
-      "signalATR": 36.668564739160225,
+      "setupId": "fresh_trend_pullback_v1_20260731:LONG:1796187600:1796256000:1796259600",
+      "signalATR": 22.245787860805954,
       "slBasis": "daily_atr_floor",
       "tpSource": "fresh_structure_or_r",
-      "extension5dPct": 5.36,
-      "peakExtensionATR": 2.298734063195422,
+      "extension5dPct": 2.18,
+      "peakExtensionATR": 3.3093543898489517,
       "rangePosition": null,
       "rangeLower": false,
-      "impulseStrengthATR": 5.957507966375112,
-      "pullbackDepthATR": 1.8623007284792275,
-      "impulsePrice": 6887.0,
-      "impulseBasePrice": 6647.0,
-      "dailyATR": 174.76299660516153,
+      "impulseStrengthATR": 3.0208018064902755,
+      "pullbackDepthATR": 0.7417134472036727,
+      "impulsePrice": 2760.5,
+      "impulseBasePrice": 2691.5,
+      "dailyATR": 70.77655829653428,
       "entryMode": "FRESH_TREND_PULLBACK_LONG",
-      "emaFastHeld": false,
+      "emaFastHeld": true,
       "emaMidHeld": true,
-      "watchId": "watch-02d20b534204c066d208a05d",
-      "watchStartedAt": "2026-12-03T09:00:49+09:00",
+      "watchId": "watch-ca7d9719feaa6da47a062336",
+      "watchStartedAt": "2026-12-03T11:21:55+09:00",
       "watchValidUntil": "2026-12-03T11:30:00+09:00",
-      "watchSourceBarStartAt": "2026-12-02T15:00:00+09:00",
-      "watchSourceBarCloseAt": "2026-12-02T15:30:00+09:00",
-      "watchSourceBarAvailableAt": "2026-12-03T09:00:41+09:00",
-      "watchEntryLowerPrice": 6862.0,
-      "watchEntryUpperPrice": 6889.50142355437,
+      "watchSourceBarStartAt": "2026-12-03T10:00:00+09:00",
+      "watchSourceBarCloseAt": "2026-12-03T11:00:00+09:00",
+      "watchSourceBarAvailableAt": "2026-12-03T11:21:18+09:00",
+      "watchEntryLowerPrice": 2758.5,
+      "watchEntryUpperPrice": 2775.1843408956047,
       "missingConditions": [
-        "watch_5m_trigger_not_reached"
+        "watch_5m_selection_completion_unproven"
       ],
       "entryRevalidated": false,
-      "entryRevalidationReason": "watch_5m_trigger_not_reached",
+      "entryRevalidationReason": "watch_5m_selection_completion_unproven",
       "watchSelectionRankPending": true,
       "rank": 9,
       "directionSymmetryPolicyVersion": "watch_direction_symmetry_v1_20261002",
@@ -4371,16 +4351,16 @@
         "blocked": false,
         "reason": "earnings_schedule_unconfirmed",
         "calendarStatus": "CACHED",
-        "evaluatedAt": "2026-12-03T09:31:58+09:00",
+        "evaluatedAt": "2026-12-03T11:28:29+09:00",
         "sourceUrl": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/index.html"
       },
       "selectionGuard": {
         "policyVersion": "focus_cap5_selection_guard_v1_20260930",
-        "trigger": 6862.0,
-        "hourlyClose": 6845.0,
-        "watchStart5mClose": 6845.0,
-        "watchStart5mCloseAt": "2026-12-02T15:25:00+09:00",
-        "watchStart5mFinal": true,
+        "trigger": 2758.5,
+        "hourlyClose": 2751.0,
+        "watchStart5mClose": null,
+        "watchStart5mCloseAt": null,
+        "watchStart5mFinal": false,
         "completionEvidenceVersion": "raw_5m_delay_v1",
         "blocked": false,
         "reasons": []
@@ -4388,74 +4368,71 @@
       "marketGateBlocked": false,
       "watchEntryPolicyVersion": "confirmed_1h_completed_5m_entry_v2_20260909",
       "currentPrice1mDiagnostic": {
-        "currentPrice": 7031.0,
-        "currentPriceQuoteAt": "2026-12-03T09:19:13+09:00",
+        "currentPrice": 2748.0,
+        "currentPriceQuoteAt": "2026-12-03T11:14:55+09:00",
         "currentPriceSource": "yahoo_focus_detection_1m_close",
-        "currentPriceAgeSeconds": 765.277,
+        "currentPriceAgeSeconds": 814.341,
         "currentPriceSession": "morning",
         "currentPriceValid": false,
         "currentPriceInvalidReason": "current_price_stale"
       },
       "currentPrice5mDiagnostic": {
-        "valid": true,
-        "reason": null,
-        "price": 7015.0,
-        "barStartAt": "2026-12-03T09:05:00+09:00",
-        "barCloseAt": "2026-12-03T09:10:00+09:00",
-        "ageSeconds": 1318.277,
+        "valid": false,
+        "reason": "watch_5m_before_watch",
+        "price": 2747.5,
+        "barStartAt": "2026-12-03T11:00:00+09:00",
+        "barCloseAt": "2026-12-03T11:05:00+09:00",
+        "ageSeconds": 1409.341,
         "session": "morning",
         "bar": {
-          "t": 1796256300,
-          "o": 6957.0,
-          "h": 7030.0,
-          "l": 6948.0,
-          "c": 7015.0,
-          "v": 209500
-        },
-        "receivedAt": "2026-12-03T09:31:58.250009+09:00",
-        "providerMarketTime": "2026-12-03T09:19:13+09:00",
-        "decisionObservedAt": "2026-12-03T09:31:58.276628+09:00"
+          "t": 1796263200,
+          "o": 2751.0,
+          "h": 2751.5,
+          "l": 2745.5,
+          "c": 2747.5,
+          "v": 9900
+        }
       },
       "shortTradeCaution": "",
       "shortEntryCaution": "",
       "shortExitRuleText": "",
       "shortAvailabilityWarning": "",
-      "displayEntryText": "watch_5m_trigger_not_reached",
+      "displayEntryText": "watch_5m_selection_completion_unproven",
       "displayRiskText": "押し目買い待ち",
-      "displayTargetText": "7099.217019480564",
+      "displayTargetText": "2860.1162108514463",
       "displayDirectionBadge": "🟢 買い",
-      "notificationDirectionText": "🟢 買いWatch：9101 日本郵船 watch_5m_trigger_not_reached",
+      "notificationDirectionText": "🟢 買いWatch：4151 協和キリン watch_5m_selection_completion_unproven",
       "viewerDirectionText": "方向：🟢 買い"
     },
     {
-      "code": "7272",
-      "name": "ヤマハ発動機",
+      "code": "4452",
+      "name": "花王",
       "theme": "",
       "tradeDirection": "LONG",
       "stateClassification": "watch",
-      "reason": "watch_selected_at_or_above_trigger",
-      "score": 65.17,
+      "reason": "watch_5m_selection_completion_unproven",
+      "score": 65.52,
       "entry": null,
-      "sl": 1804.1775071715765,
-      "tp": 1893.7910027842545,
-      "rr": 1.499999999999997,
+      "sl": 4168.087613595729,
+      "tp": 4352.475824686488,
+      "rr": 1.5,
       "shares": null,
       "currentPrice": null,
       "currentPriceValid": false,
       "currentPriceInvalidReason": "current_price_not_required_for_watch_selection",
-      "lastCompletedClose": 1833.0,
+      "lastCompletedClose": 4215.0,
       "activeFocusPosition": false,
       "entryPolicyVersion": "confirmed_1h_completed_5m_entry_v2_20260909",
       "setupDiagnosticLong": {
-        "impulseStrengthATR": 6.556083103598551,
-        "pullbackDepthATR": 0.9106134732166195,
+        "impulseStrengthATR": 5.164866550558128,
+        "pullbackDepthATR": 0.268918621127229,
         "setupType": "FRESH_TREND_PULLBACK",
         "favorable": true,
         "g4Passed": true,
         "g4Reason": null,
         "g5Passed": false,
         "g5Reason": "reservation_price_not_applicable",
-        "atrRatio": 0.005813627205784502,
+        "atrRatio": 0.0068658516458073166,
         "lowVolatility": true,
         "stage2Reason": "candidate",
         "stage2Gate": null,
@@ -4464,7 +4441,7 @@
         "stage2RangePosition": null,
         "stage2RangeLower": false,
         "stage2SupportDistanceATR": null,
-        "stage2RoomATR": 5.026367747278665,
+        "stage2RoomATR": 3.7987035817848667,
         "stage2RoomBreak": true,
         "stage2BreakdownRetest": false,
         "selectionReason": "selected"
@@ -4481,9 +4458,9 @@
       },
       "directionLabel": "🟢 買い",
       "stateLabel": "買い / 条件待ち",
-      "finalActionLabel": "選定時トリガー超過（ENTRY不可）",
+      "finalActionLabel": "ENTRY待ち",
       "finalAction": "WAIT",
-      "promotionHint": "選定時点で価格が既にトリガー以上: この選定ではENTRYしない",
+      "promotionHint": "完成5分足がENTRY帯で確定すればENTRY",
       "effectiveFrom": "2026-09-09T15:30:00+09:00",
       "watchSelectionPolicyVersion": "confirmed_1h_stop_limit_reservation_v1_20260818",
       "watchSelectionMethod": "confirmed_hourly_bars_daily_bars_existing_gates_score_capacity",
@@ -4491,16 +4468,16 @@
         "LONG": {
           "volumeInput": {
             "version": "continuation_volume_window_v1",
-            "barCount": 140,
+            "barCount": 142,
             "windowCount": 23,
-            "windowStartIndex": 117,
+            "windowStartIndex": 119,
             "insideCounts": {
-              "positive": 20,
-              "zero": 3
+              "zero": 3,
+              "positive": 20
             },
             "outsideCounts": {
               "zero": 16,
-              "positive": 101
+              "positive": 103
             },
             "invalidCount": 19,
             "samples": [
@@ -4542,8 +4519,8 @@
               }
             ],
             "samplesTruncated": true,
-            "sourceHash": "a8905d1e1032cbd78df99764bdcb41af773b110575c840c06e2311e6e7b239f8",
-            "inputHash": "4cf97443ddb24981e028210775d97e0d1b570a1e98877af85eebc19311dc7e72"
+            "sourceHash": "0f40dc764866b4e8c95cb35fdb22014fcfe9817e46bc9a8f01ae89afb13129e3",
+            "inputHash": "b231542b42492ee2698cb3b323154241cb8436de8f5361c1f861eee677f9cbe5"
           },
           "status": "REJECTED",
           "reason": "continuation_volume_zero"
@@ -4551,16 +4528,16 @@
         "SHORT": {
           "volumeInput": {
             "version": "continuation_volume_window_v1",
-            "barCount": 140,
+            "barCount": 142,
             "windowCount": 23,
-            "windowStartIndex": 117,
+            "windowStartIndex": 119,
             "insideCounts": {
-              "positive": 20,
-              "zero": 3
+              "zero": 3,
+              "positive": 20
             },
             "outsideCounts": {
               "zero": 16,
-              "positive": 101
+              "positive": 103
             },
             "invalidCount": 19,
             "samples": [
@@ -4602,51 +4579,51 @@
               }
             ],
             "samplesTruncated": true,
-            "sourceHash": "a8905d1e1032cbd78df99764bdcb41af773b110575c840c06e2311e6e7b239f8",
-            "inputHash": "4cf97443ddb24981e028210775d97e0d1b570a1e98877af85eebc19311dc7e72"
+            "sourceHash": "0f40dc764866b4e8c95cb35fdb22014fcfe9817e46bc9a8f01ae89afb13129e3",
+            "inputHash": "b231542b42492ee2698cb3b323154241cb8436de8f5361c1f861eee677f9cbe5"
           },
           "status": "REJECTED",
           "reason": "continuation_volume_zero"
         }
       },
-      "tp1": 1893.7910027842545,
-      "tp2": 1913.5229054166477,
-      "tp3": 1958.9459054166477,
-      "plannedEntryPrice": 1840.0229054166477,
-      "stopTriggerPrice": 1832.0,
-      "entryLowerPrice": 1832.0,
-      "entryUpperPrice": 1840.0229054166477,
-      "invalidationPrice": 1824.0,
+      "tp1": 4352.475824686488,
+      "tp2": 4389.353466904639,
+      "tp3": 4478.070898032032,
+      "plannedEntryPrice": 4241.842898032032,
+      "stopTriggerPrice": 4220.0,
+      "entryLowerPrice": 4220.0,
+      "entryUpperPrice": 4241.842898032032,
+      "invalidationPrice": 4171.0,
       "setupType": "FRESH_TREND_PULLBACK",
-      "setupId": "fresh_trend_pullback_v1_20260731:LONG:1795586400:1796184000:1796187600",
-      "signalATR": 10.697207222196868,
+      "setupId": "fresh_trend_pullback_v1_20260731:LONG:1796101200:1796191200:1796256000",
+      "signalATR": 29.123864042709307,
       "slBasis": "daily_atr_floor",
       "tpSource": "fresh_structure_or_r",
-      "extension5dPct": 3.16,
-      "peakExtensionATR": 2.3752296899982106,
+      "extension5dPct": 3.14,
+      "peakExtensionATR": 2.661651316299046,
       "rangePosition": null,
       "rangeLower": false,
-      "impulseStrengthATR": 6.556083103598551,
-      "pullbackDepthATR": 0.9106134732166195,
-      "impulsePrice": 1834.0,
-      "impulseBasePrice": 1760.5,
-      "dailyATR": 44.806747806339025,
+      "impulseStrengthATR": 5.164866550558128,
+      "pullbackDepthATR": 0.268918621127229,
+      "impulsePrice": 4179.0,
+      "impulseBasePrice": 4033.0,
+      "dailyATR": 89.95655175143024,
       "entryMode": "FRESH_TREND_PULLBACK_LONG",
       "emaFastHeld": true,
       "emaMidHeld": true,
-      "watchId": "watch-d7c4fe87f17e7a22f5681e44",
-      "watchStartedAt": "2026-12-03T09:31:35+09:00",
+      "watchId": "watch-bb6d09d196faa9a17952bf5c",
+      "watchStartedAt": "2026-12-03T11:21:55+09:00",
       "watchValidUntil": "2026-12-03T11:30:00+09:00",
-      "watchSourceBarStartAt": "2026-12-02T15:00:00+09:00",
-      "watchSourceBarCloseAt": "2026-12-02T15:30:00+09:00",
-      "watchSourceBarAvailableAt": "2026-12-03T09:31:17+09:00",
-      "watchEntryLowerPrice": 1832.0,
-      "watchEntryUpperPrice": 1840.0229054166477,
+      "watchSourceBarStartAt": "2026-12-03T10:00:00+09:00",
+      "watchSourceBarCloseAt": "2026-12-03T11:00:00+09:00",
+      "watchSourceBarAvailableAt": "2026-12-03T11:21:20+09:00",
+      "watchEntryLowerPrice": 4220.0,
+      "watchEntryUpperPrice": 4241.842898032032,
       "missingConditions": [
-        "watch_selected_at_or_above_trigger"
+        "watch_5m_selection_completion_unproven"
       ],
       "entryRevalidated": false,
-      "entryRevalidationReason": "watch_selected_at_or_above_trigger",
+      "entryRevalidationReason": "watch_5m_selection_completion_unproven",
       "watchSelectionRankPending": true,
       "rank": 10,
       "directionSymmetryPolicyVersion": "watch_direction_symmetry_v1_20261002",
@@ -4655,29 +4632,27 @@
         "blocked": false,
         "reason": "earnings_schedule_unconfirmed",
         "calendarStatus": "CACHED",
-        "evaluatedAt": "2026-12-03T09:31:58+09:00",
+        "evaluatedAt": "2026-12-03T11:28:29+09:00",
         "sourceUrl": "https://www.jpx.co.jp/listing/event-schedules/financial-announcement/index.html"
       },
       "selectionGuard": {
         "policyVersion": "focus_cap5_selection_guard_v1_20260930",
-        "trigger": 1832.0,
-        "hourlyClose": 1833.0,
+        "trigger": 4220.0,
+        "hourlyClose": 4215.0,
         "watchStart5mClose": null,
         "watchStart5mCloseAt": null,
         "watchStart5mFinal": false,
         "completionEvidenceVersion": "raw_5m_delay_v1",
-        "blocked": true,
-        "reasons": [
-          "hourly_close_at_or_above_trigger"
-        ]
+        "blocked": false,
+        "reasons": []
       },
       "marketGateBlocked": false,
       "watchEntryPolicyVersion": "confirmed_1h_completed_5m_entry_v2_20260909",
       "currentPrice1mDiagnostic": {
-        "currentPrice": 1824.0,
-        "currentPriceQuoteAt": "2026-12-03T09:19:09+09:00",
+        "currentPrice": 4209.0,
+        "currentPriceQuoteAt": "2026-12-03T11:15:36+09:00",
         "currentPriceSource": "yahoo_focus_detection_1m_close",
-        "currentPriceAgeSeconds": 769.277,
+        "currentPriceAgeSeconds": 773.341,
         "currentPriceSession": "morning",
         "currentPriceValid": false,
         "currentPriceInvalidReason": "current_price_stale"
@@ -4685,29 +4660,29 @@
       "currentPrice5mDiagnostic": {
         "valid": false,
         "reason": "watch_5m_before_watch",
-        "price": 1826.5,
-        "barStartAt": "2026-12-03T09:05:00+09:00",
-        "barCloseAt": "2026-12-03T09:10:00+09:00",
-        "ageSeconds": 1318.277,
+        "price": 4210.0,
+        "barStartAt": "2026-12-03T11:00:00+09:00",
+        "barCloseAt": "2026-12-03T11:05:00+09:00",
+        "ageSeconds": 1409.341,
         "session": "morning",
         "bar": {
-          "t": 1796256300,
-          "o": 1826.5,
-          "h": 1826.5,
-          "l": 1818.0,
-          "c": 1826.5,
-          "v": 75000
+          "t": 1796263200,
+          "o": 4215.0,
+          "h": 4215.0,
+          "l": 4208.0,
+          "c": 4210.0,
+          "v": 20400
         }
       },
       "shortTradeCaution": "",
       "shortEntryCaution": "",
       "shortExitRuleText": "",
       "shortAvailabilityWarning": "",
-      "displayEntryText": "watch_selected_at_or_above_trigger",
+      "displayEntryText": "watch_5m_selection_completion_unproven",
       "displayRiskText": "押し目買い待ち",
-      "displayTargetText": "1893.7910027842545",
+      "displayTargetText": "4352.475824686488",
       "displayDirectionBadge": "🟢 買い",
-      "notificationDirectionText": "🟢 買いWatch：7272 ヤマハ発動機 watch_selected_at_or_above_trigger",
+      "notificationDirectionText": "🟢 買いWatch：4452 花王 watch_5m_selection_completion_unproven",
       "viewerDirectionText": "方向：🟢 買い"
     }
   ],
@@ -4742,8 +4717,8 @@
     "isEntrySignal": false,
     "description": "1時間足上昇トレンド中にRCI9/36/52が-75以下で、RCI9が上向いた押し目反転監視候補",
     "marketDate": "2026-12-03",
-    "generatedAt": "2026-12-03T09:35:00+09:00",
-    "runId": "20261203-093135-eng001",
+    "generatedAt": "2026-12-03T12:30:00+09:00",
+    "runId": "20261203-112805-eng001",
     "status": "not_generated",
     "candidates": [],
     "totalCandidates": 0,
@@ -4759,8 +4734,8 @@
   "diagnostics": {
     "ready": true,
     "marketDate": "2026-12-03",
-    "generatedAt": "2026-12-03T09:35:00+09:00",
-    "runId": "20261203-093135-eng001",
+    "generatedAt": "2026-12-03T12:30:00+09:00",
+    "runId": "20261203-112805-eng001",
     "dataIntegrity": {},
     "focusDiagnostics": {},
     "watchDiagnostics": {},
@@ -4776,8 +4751,8 @@
     "source": "MTS-Engine bridge latest",
     "focusZeroAllowed": true
   },
-  "notificationType": "morning",
-  "notificationLabel": "朝",
-  "shortNotificationText": "【相場レーダー｜2026/12/03 朝】\n地合い：complete\nFocus：5件\nWatch：10件\n本日の方向：買い優勢\n買い 4 / 中立 0 / 売り 1\n🟢 買いFocus：6861 キーエンス 15240.0\n🟢 買いFocus：6770 アルプスアルパイン 1980.5\n🟢 買いFocus：9513 J-POWER 4102.0\n注目：---\nENTRY候補：0件\n方針：売買条件を変更せず、Focus/Watch/ENTRY不成立理由を確認。\n詳細は本日のレーダーページで確認。",
+  "notificationType": "midday",
+  "notificationLabel": "昼",
+  "shortNotificationText": "【相場レーダー｜2026/12/03 昼】\n地合い：complete\nFocus：5件\nWatch：10件\n本日の方向：買い優勢\n買い 4 / 中立 0 / 売り 1\n🟢 買いFocus：4684 オービック 6524.0\n🟢 買いFocus：6861 キーエンス 15240.0\n🟢 買いFocus：9513 J-POWER 4102.0\n注目：---\nENTRY候補：0件\n方針：売買条件を変更せず、Focus/Watch/ENTRY不成立理由を確認。\n詳細は本日のレーダーページで確認。",
   "dailyNotificationPath": "reports/radar-notifications-2026-12-03.json"
 }
