@@ -973,6 +973,18 @@
     </div>`;
   }
 
+  function delayedEntryHint(row) {
+    const observedTiming = row.entryTimingPolicyVersion === "decision_observed_delayed_quote_v1_20261206";
+    if (!observedTiming && row.entryPriceSource !== "yahoo_completed_5m_close") return "";
+    if (!observedTiming) return '<div class="hint-text">遅延参考値</div>';
+    const seconds = row.entryQuoteDelaySeconds;
+    const delay = typeof seconds === "number" && Number.isFinite(seconds) && seconds >= 0
+      ? (seconds / 60).toFixed(1) + "分" : "—";
+    const title = `判断時刻: ${row.entryCapturedAt || "—"}\n価格時刻: ${row.entryQuoteAt || "—"}\n実遅延: ${delay}`;
+    const safeTitle = esc(title).replace(/"/g, "&quot;").replace(/'/g, "&#39;");
+    return `<div class="hint-text" title="${safeTitle}">遅延参考値</div>`;
+  }
+
   function renderFocus(rows) {
     $("focusCount").textContent = rows.length + "件";
     const body = $("focusBody");
@@ -994,7 +1006,7 @@
         <td class="code">${esc(r.code)}<div class="hint-text">${esc(r.name)}</div>${r.setupType === "TREND_CONTINUATION_BREAKOUT" ? '<div class="hint-text">トレンド継続型</div>' : ""}<div class="symbol-links">${themePlaceholder(r.code)}${chartLink(r.code)}</div></td>
         <td>${dirBadge(r.tradeDirection, r.directionLabel)}</td>
         <td>${stateBadge(r.stateClassification, r.stateLabel)}${marketGateBadge(r)}${earningsWarningBadge(r)}</td>
-        <td class="num">${fmtPrice(r.entry)}</td>
+        <td class="num">${fmtPrice(r.entry)}${delayedEntryHint(r)}</td>
         <td class="num">${fmtPrice(r.sl)}</td>
         <td class="num">${fmtPrice(r.tp1 ?? r.tp)}</td>
         <td class="num">${fmtPrice(r.tp2)}</td>
